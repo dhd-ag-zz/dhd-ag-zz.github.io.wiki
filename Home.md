@@ -83,6 +83,4 @@
     -   [Task Force Bibliographie / Zotero](167092175.html)
         -   [Treffen 2022-04-28](Treffen-2022-04-28_167092179.html)
 
-[2019-11 DHd ZZ ECPO_pub](files/workshop Nov. 2019/2019-11 DHd ZZ ECPO_pub.pdf "2019-11 DHd ZZ ECPO_pub")
-
-[test1](files/test2.pdf "Test3")
+[2019-11 DHd ZZ ECPO_pub](files/workshop%20Nov%2e%202019/2019-11%20DHd%20ZZ%20ECPO_pub.pdf "2019-11 DHd ZZ ECPO_pub")
