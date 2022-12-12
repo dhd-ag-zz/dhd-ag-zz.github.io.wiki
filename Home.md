@@ -1,7 +1,5 @@
 # Welcome to the dhd-ag-zz.github.io wiki!
 
-## Available Pages:
-
 -   [AG Zeitungen & Zeitschriften Home](108141917.html)
     <img src="images/icons/contenttypes/home_page_16.png" data-border="0"
     data-align="absmiddle" width="16" height="16" />
