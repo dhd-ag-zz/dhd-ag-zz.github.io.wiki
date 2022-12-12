@@ -1,7 +1,1 @@
-test
-
-[datei](https://github.com/dhd-ag-zz/dhd-ag-zz.github.io/blob/master/docs/2019-10-29-Telko_108142051.html)
-
-[google](https://google.com)
-
-[Das ist eine Datei](files/uzh-dhd-workshop-frankfurt.pdf)
+[Das ist eine Datei](files/uzh-dhd-workshop-frankfurt.pdf) (s. [How to add files to a wiki page](https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2#how-do-i-add-files-to-a-wiki-page))
