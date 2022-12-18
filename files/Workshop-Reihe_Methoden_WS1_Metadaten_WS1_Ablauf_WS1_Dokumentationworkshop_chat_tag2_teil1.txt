@@ -1,0 +1,124 @@
+[08:45] Welcome to <b>Metadaten Workshop AG ZZ</b>!<br><br>For help on using BigBlueButton see these (short) <a href="http://www.bigbluebutton.org/html5" target="_blank"><u>tutorial videos</u></a>.<br><br>To join the audio bridge click the phone button.  Use a headset to avoid causing background noise for others.<br><br><br><br>To join this meeting by phone, dial:<br>  0551-28878675<br>Then enter 20410 as the conference PIN number.<br>To mute and unmute yourself as a phone user press 0.
+[08:48] Matthias : moin moin
+[08:51] Andreas Lueschow : https://metadata-tutorial.teaching.room3b.eu/
+[08:52] Torsten : moinsen
+[08:54] Torsten : ihr hört mich nicht und seht mich nicht, oder? kann kamera und mikro irgendwie nicht freigeben
+[08:54] Andreas Lueschow : Nichts zu hören
+[08:54] Andreas Lueschow : und zu sehen auch nicht
+[08:55] Torsten : ok, ich geh nochmal raus und verbinde neu
+[08:57] Jozef Tancer : Guten Morgen
+[08:58] Katharina Brückmann : Guten Morgen :)
+[08:58] Hannes Fischer : Guten Morgen
+[08:58] Hendrikje Schauer : Guten Morgen!
+[08:58] Vojtěch Malínek : Guten Morgen!
+[08:59] Jörg Lehmann : Guten Morgen!
+[09:00] Szabó Judit : Guten Morgen!
+[09:00] Patrick Dinger : Guten Morgen.
+[09:00] Marjam Trautmann : Guten Morgen!
+[09:01] Christian Sieg : Nein, mein Sohn wurde 15. Habe Geburtstag gefeiert!
+[09:01] Christian Sieg : Eben!
+[09:02] Nanette Rißler-Pipka : https://dhd-ag-zz.github.io/
+[09:03] Christian Sieg : Wie komme ich auf die Seite, auf der die Ordner verzeichnet sind? Z.B der Ordner, der vom local writer gespeichert wurde. Der Link stand gestern im Chat...
+[09:03] Simon Rebohm : https://metadata-tutorial.teaching.room3b.eu/user/[USERNAME]/tree
+[09:04] Christian Sieg : @Simon: Danke!
+[09:04] Mark : Es sollte jetzt auch rechts-oben, neben dem "Download" Link ein "Files" Link existieren, der führt auch dorthin.
+[09:04] Simon Rebohm : Sehr komfortabel!
+[09:05] Hendrikje Schauer : Großartig, vielen Dank!
+[09:13] Jörg Lehmann : row over Intranda!
+[09:17] Hannes Fischer : ?
+[09:25] Malte Windrath : de, ger Deutsch etc... müssten eigentlich noch angepasst werden, damit sie ausgewertet können?
+[09:25] Torsten : Anscheinend wurden verschiedene Codes für 'lang' verwendet (de/ger/Deutsch)?
+[09:25] Malte Windrath : genau
+[09:26] Torsten : Immerhin lassen sich die codes leicht auseinanderhalten
+[09:26] Torsten : (2LC, 3LC)
+[09:27] Nanette Rißler-Pipka : "putzen" ist ein guter Begriff :-) ist ja auch richtig Arbeit
+[09:27] Matthias : ist die empfehlung, das in den lokalen daten anzupassen, oder können die optionen auch einfach als alternative werte mit eingeschlossen werden?
+[09:28] Torsten : Ein schöner Eintrag ist "zxx"
+[09:28] Matthias : okay
+[09:28] Matthias : "irgendwas chinesisches"?
+[09:28] Torsten : (wenn ich es richtig lese, sind das Dokumente ohne Text)
+[09:30] Vojtěch Malínek : Bitte, was in den Tabelle geschieht, wann in einem Record mehr als eine Werte ist (zum Beispiel zwei Sprachen usw,)?
+[09:31] Torsten : zwei oder mehr Sprachen sind hier "mul" ...
+[09:31] Torsten : https://de.wikipedia.org/wiki/ISO_639
+[09:32] Vojtěch Malínek : OK, verstehe, ich denke an der allgemeinen Ebene
+[09:32] Torsten : vllt. bekommt man auch noch raus, welche gemeint sind
+[09:33] Torsten : Ja, gute Frage, Vojtech!
+[09:34] Vojtěch Malínek : :-)
+[09:35] Jörg Lehmann : Erkennt python automatisch, ob es sich um kategoriale oder numerische Variablen (integer usf.) handelt?
+[09:37] Torsten : Das waren sehr hilfreiche statistische Hinweise, glaube ich!
+[09:38] Torsten : (zumindest für mich als Geisti, der das nie systematisch gelernt hat)
+[09:38] Katharina Brückmann : Vielleicht könnte man ein einzelnes Label aus beiden erzeugen
+[09:40] Vojtěch Malínek : OK, danke, verstehe :-)
+[09:41] Matthias : "titel token" bedeutet hier sowas woe wörter (mit leerzeichen voneinander abgesetzt)?
+[09:41] Jörg Lehmann : Was bedeutet "dtype: float64"?
+[09:41] Matthias : wenn es keine leerzeichen gibt, bleibt das also 1
+[09:42] Matthias : oder wenn das chinesisch keine leerzeichen kennt...
+[09:42] Malte Windrath : https://de.wikipedia.org/wiki/Gleitkommazahl
+[09:42] Matthias : :)
+[09:42] Malte Windrath : float = gleitkommazahl
+[09:42] Jörg Lehmann : ah!
+[09:43] Matthias : ja. klar, danke!
+[09:47] Torsten : da lohnt es sich vermutlich auch die obersten fünf mal direkt anzuschauen
+[09:48] Andreas Lueschow : Vielleicht sind es auch Fehler in den Daten. Wenn z.B. das Abstract aus Versehen im Titelfeld gelandet ist ...
+[09:48] Torsten : ja, genau
+[09:49] Torsten : Oder typographische S p e r r u n g im Titel abgebildet wurde ;)
+[09:49] Simon Rebohm : @Torsten: Für die Goethe-DB sollten wir immer die ganze Titelseite ins Titelfeld geben...
+[09:52] Torsten : Interessant. Dann schließt sich evtl. die Frage an, was "Titel" bedeuten soll bzw. inwieweit sich z.B. Titel von 1600 noch mit Titeln von 1900 vergleichen lassen
+[09:54] Simon Rebohm : Bis ins 19. Jh. sind die "Titel", wenn man sie als solche versteht elendig lang. Wir haben uns als BearbeiterInnen aber aus Gründen nicht immer an diese Anweisung gehalten.
+[09:54] Torsten : schlau ;)
+[10:00] Nanette Rißler-Pipka : Kannst bitte nochmal wiederholen wo du was auch oben in erster Zeile geändert hast?
+[10:00] Nanette Rißler-Pipka : okay
+[10:01] Matthias : die empfehlung ist  also, codes über (hier)  map_language zu mappen? coole funktion
+[10:03] Katharina Brückmann : Der Funktionsaufruf von map_language erfolgt im Tutorial ja bei "mapping". Wo genau wird denn das Argument "record" an die Funktion übergeben?
+[10:03] Torsten : Jetzt verändern wir nur die Liste mit den bereits durchgezählten Sprachcodes, richtig? Könnte man auch die Werte in dem Original-Record modifizieren bzw dort einen Eintrag "normalized_lang" (oder ähnlich) einfügen?
+[10:03] Matthias : im prinzip kann man sich sein eigenes mapping bauen
+[10:04] Malte Windrath : oder irgendwie den alten orginalen record "backupen"
+[10:04] Torsten : ... und ggf. in seine eigene library verpacken
+[10:05] Torsten : (also die mapping funktion jetzt)
+[10:05] Katharina Brückmann : Ah, ok. Danke für die Erklärung!
+[10:06] Katharina Brückmann : Müssten bei mehreren Parametern dann lediglich die nicht-records übergeben werden?
+[10:06] Torsten : Danke, das df hatte ich vergessen :)
+[10:06] Katharina Brückmann : (Ist vermutlich abhängig vom konkreten Fall)
+[10:08] Jörg Lehmann : Kann man die map_language-Funktion auch für das Reinigen anderer Spalten verwenden? Etwa if record.id == usf.?
+[10:09] Torsten : Ja, eine Versionierung der Datensätze erscheint sinnvoll :)
+[10:10] Jörg Lehmann : Prima, entspricht also in etwa grepl :-)
+[10:11] Jörg Lehmann : mich irritierte nur, dass map_language auf die Spalte lang angewendet wurde ...
+[10:13] Jörg Lehmann : ja, alles gut!
+[10:20] Marjam Trautmann : könntest du nochmal zeigen, wie du auf min. 10 gefiltert hast? das ging mir ein wenig zu schnell
+[10:20] Torsten : Gerne auch die letzten vier Zeilen nochmal für das lokale Dateiensystem
+[10:21] Jörg Lehmann : from polymatheia.data.writer import LocalWriter
+writer = LocalWriter('europeana_clean', 'id')
+writer.write(filtered)
+[10:21] Torsten : danke :)
+[10:21] Marjam Trautmann : achso :)
+[10:21] Jörg Lehmann : Wie exportiert man den df z.B. als csv-Datei?
+[10:22] Marjam Trautmann : kann man das nicht auch mit einem Wert machen, bei einer großen Masse an Daten könte das einfügen ja umständlich sein, oder?
+[10:22] Marjam Trautmann : *könnte
+[10:22] Malte Windrath : mit pandas.DataFrame.to_csv
+ ?
+[10:23] Marjam Trautmann : hehe ok :)
+[10:23] Andreas Lueschow : Für die Lesbarkeit eigentlich auch immer nicht schlecht, wenn man direkt aus dem Code erlesen kann, welche Werte gefiltert wurden
+[10:35] Nanette Rißler-Pipka : meine Zahlen sind leicht anders:
+[10:35] Nanette Rißler-Pipka : 713    True
+714    True
+715    True
+716    True
+717    True
+Name: lang, Length: 718, dtype: bool
+[10:36] Nanette Rißler-Pipka : okay
+[10:40] Christian Sieg : Was sagt uns die 4533.0?
+[10:50] Nanette Rißler-Pipka : Pause?
+[10:51] Jörg Lehmann : Einige Universitäten haben übrigens statistische Beratungen, an die man sich wenden kann...
+[10:51] Matthias : wow
+[10:51] Torsten : Das ist ja geradezu Luxus :)
+[10:51] Jörg Lehmann : Uni Tübingen, FU Berlin ... einfach mal googeln
+[10:52] Jörg Lehmann : Die amüsieren sich gerne mit Geisteswissenschaftlern
+[10:52] Torsten : gut zu wissen :)
+[10:52] Matthias : in hd sinds die mediziner
+[10:53] Katharina Brückmann : Ich glaube die Aufzeichnung läuft noch
+[10:53] Torsten : Der Pausenraum ist geöffnet:
+https://www.yotribe.com/r?id=41cb19-036qo
+[10:54] Andreas Lueschow : @Katharina, danke!
+[10:54] Matthias : super. vielen dank!
+[10:54] Nanette Rißler-Pipka : 11:15 geht es weiter
+[10:57] Nanette Rißler-Pipka : Um die Aufzeichnung in zwei Teile zu teilen, schließe ich einmal diesen Raum und öffne ihn wieder. Chat und Notes werden kopiert.

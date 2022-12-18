@@ -1,0 +1,253 @@
+
+            [08:32] Nanette Rißler-Pipka : https://dhd-ag-zz.github.io/
+[08:56] Salina Grünwald : Guten Morgen
+[09:02] Oliver Mahrle : Mein github-Benutzername ist olivermahrle
+[09:04] Mark Hall : Danke
+[09:06] Julia Debernitz (WLB) : wurde der link zum Tutorial schon verteilt? dann habe ich das übersehen :D
+[09:06] Mark Hall : Ich glaube nur an Nanette :-)
+[09:06] Birte Neubauer : Ich bin auch kurzfristig kurzfristig dazugekommen, mein github Benutzername ist birte-nbr
+[09:06] Mark Hall : @Birte Super, danke
+[09:07] Mark Hall : Ich verteile den Tutoriallink dann wenn Andreas fertig ist.
+[09:12] Till Grallert : Guten Morgen, meine Internetverbindung ist so unstabil, dass ich immer wieder rausfliege
+[09:14] Nanette Rißler-Pipka : vielleicht klappt es, wenn wir gleich alle das Video ausschlaten? Nach der Vorstellungsrunde?
+[09:15] Till Grallert : mein github benutzername ist tillgrallert
+[09:15] Julia Eibinger : Manchmal hilft es der Verbindung, die Bildübertragung in den Einstellungen ganz zu verbieten.
+[09:15] Till Grallert : mein github benutzername ist tillgrallert
+[09:15] Julia Eibinger : das schaltet dann bei einem selbst die Bilder zwar dauerhaft aus, entlastet aber.
+[09:15] Mark Hall : @Till Super, danke!
+[09:17] Esther Menhard : Ich halte das Mikro das nächste Mal etwas höher ... das hilft sicher.
+[09:17] Ulrike : Ich bringe ja ungern doch Zoom ins Spiel, BBB mag manchmal einfach nicht so viele Teilnehmer*innen und ist auch etwas ein Sensibelchen ;-)
+[09:17] Julia Debernitz (WLB) : glaube vorher ist dann Video ausschalten die lösung :D
+[09:18] ggoetz : Ich finde BBB super, aber das ist auch eine Bundesland-Sache, weil das in Niedersachsen Standard ist.
+[09:18] Julia Debernitz (WLB) : also nur video an wer redet
+[09:18] Mark Hall : Genau
+[09:43] Ulrike : Ah auch Team Library Carpentry, Volker
+[09:46] Till Grallert : @Nanette, könntest du den Link nochmals teilen?
+[09:46] Nanette Rißler-Pipka : welchen Link?
+[09:46] Julia Debernitz (WLB) : Ich denke eine Person kann schon ihr Video teilen
+[09:46] Till Grallert : oben Links.
+[09:46] Birte Neubauer : https://aluesch.pages.gwdg.de/reveal_presentations/talks/2021_03_22-vDHd/
+[09:46] Birte Neubauer : https://aluesch.pages.gwdg.de/more-metadata-nikola/posts/mets-mods-co-wo-sind-meine-metadaten/
+[09:47] Esther Menhard : Die Links sind auch in den geteilten Notizen zu finden.
+[09:47] Mark Hall : Machen wir
+[10:52] ggoetz : Lauter bitte
+[10:53] Ulf Otto : @Andreas: Könntest Du noch ein, zwei Sätze zur Darstellung von MODS als RDF/Linked Data sagen?
+[11:01] Mark Hall : https://metadata-tutorial.teaching.room3b.eu
+[11:02] Anja Gerber : Ich hab die Fehlermeldung: 2021-03-22T10:01:38.835661Z [Warning] 0/2 nodes are available: 1 node(s) didn't match node selector, 1 node(s) exceed max volume count.
+[11:03] Anja Gerber : Ok, danke :)
+[11:04] Ulrike : Pause bis 11:15?
+[11:04] Ulrike : Gerne bis 11:30 :))
+[11:04] Till Grallert : gerne bis 11:30
+[11:04] Volker Haider : 11:30 Uhr gefällt mir auch gut :)
+[11:05] Kathi Woitas : Vielleicht noch zur Ergänzung zum Verständnis von Metadaten in der Bibliothekswelt. Dort werden verschiedne Metadaten-Standards kombiniert, um die sog. "bibliografische Kontrolle" herzustellen. Kombiniert werden: 1. Metadatenschemata
+(Definition eines Metadatensatzes bzw. der Metadatenelemente, die in diesem Metadatenset zusammengefasst sind, z.B. Dublin Core), 
+2.  Datenwertstandards (welche die möglichen Attributwerte für die Metadatenelemente festlegen, z.B. GND), 3. Erschließungsstandards
+(welche die Ableitung der Metadaten vom Objekt reglementieren, z.B. RDA), 4.  Kodierungsstandards (z.B. MARCxml).
+[11:07] Andreas Lueschow : Danke für die Ergänzung!
+[11:07] Nanette Rißler-Pipka : Ich kopiere das mal in die geteilten Notizen
+[11:10] Julia Debernitz (WLB) : Bei mir hat die Seite zum Metadata Tutorial jetzt erfolgreich geladen :)
+[11:10] Mark Hall : Sehr gut :-)
+[11:12] Sophie Hammer : bei mir sagts Spawn failed: Timeout
+[11:12] Anke Taube : Ich bekomme auch Spawn failed: Timeout
+[11:12] Till Grallert : still starting up
+[11:13] Anja Gerber : Bei mir hat es nicht funktioniert, hab eine sehr lange Fehlermeldung...
+[11:13] Mark Hall : Einfach die Seite nocheinmal laden
+[11:13] Anja Gerber : Im Prinzip auch spawn: time out
+[11:14] Birte Neubauer : Könnte jemand nochmal den Zeitplan für heute reinschicken?
+[11:14] Anja Gerber : Jetzt lädt gar nichts mehr
+[11:15] Mark Hall : ARGLS :-)
+[11:15] Nanette Rißler-Pipka : Zeitplan: alles 30 Minuten später, also Mittagspause um 12:30-13:30 Uhr. Ende schaffen wir aber dennoch vermutlich um 16 Uhr
+[11:16] ggoetz : 2021-03-22T10:03:45.015078Z [Warning] 0/3 nodes are available: 1 node(s) didn't match node selector, 1 node(s) exceed max volume count, 1 node(s) had taint {node.kubernetes.io/not-ready: }, that the pod didn't tolerate.
+[11:16] Salina Grünwald : Hier das Gleiche wie bei den anderen: erst timeout, bei neuem Versuch  mit verschiedenen Browsern geschieht nichts
+[11:16] Anja Gerber : Kann man das auch "lokal" in Anaconda oder Google Colab bearbeiten?
+[11:18] Mark Hall : Ok. Server ist wieder da. Einfach nocheinmal versuchen.
+[11:18] Anke Taube : jetzt hat es geklappt - danke!
+[11:18] Oliver Mahrle : bei mir hat es jetzt funktioniert
+[11:18] Salina Grünwald : BÄM - hier auch, Danke!
+[11:18] Julia Debernitz (WLB) : hier geht es auch
+[11:19] Birte Neubauer : top bin auch drin :)
+[11:19] Ulrike : Wie lange dauert das so erfahrungsgemäß?
+[11:19] Julia Debernitz (WLB) : beim ersten mal waren es schon 3-5 minuten bei mir
+[11:19] Ulrike : Der Balken ist jetzt schon verdächtig lange in der Mitte stehen gebliebeb und es scheint sich nicht viel zu tun
+[11:19] Mark Hall : Wer es lieber lokal laufen lassen will, da kann man im "Next Steps" Teil des Tutorials nachlesen, was dafür benötigt wird.
+[11:19] Ulf Otto : Bei mir hakt es noch: Warning AttachVolume.Attach failed for volume ...
+[11:19] Mark Hall : @Ulrike vermutlich kommt gerade eine neue VM dazu, dauert dann so zwischen 3-5 Minuten.
+[11:20] Nanette Rißler-Pipka : Normalerweise braucht es nur etwas Geduld: ich glaube in der Cloud geht es schneller als die lokale Installation
+[11:20] Ulf Otto : @Mark: hast Du nochmal den Link für das Tutorial?
+[11:20] Mark Hall : https://metadata-tutorial.teaching.room3b.eu
+[11:21] Mark Hall : @Ulf Kannst du mir nochmal deinen Usernamen schicken?
+[11:21] Ulf Otto : 756f
+[11:21] Mark Hall : Got it. Danke.
+[11:22] Anja Gerber : Ich bin immer noch nicht drin :(
+[11:23] Mark Hall : @Anja Checking
+[11:23] ggoetz : Bei mir geht's jetzt
+[11:23] Ulf Otto : Gleiches bei mir...
+[11:23] Ulf Otto : Also: es läuft noch nicht...
+[11:23] Martin Dröge : Läuft bei mir!
+[11:24] Mark Hall : @Ulf Sollte demnächst da sein
+[11:24] Mark Hall : @Anja Nochmal username, bitte
+[11:25] Anja Gerber : anjagerberwerder
+[11:25] Anja Gerber : Aber es lädt! Juhu!
+[11:26] Volker Haider : Nach einem Wechsel von FF zu Chrome hat's jetzt auch bei mir funktioniert.
+[11:26] Ulrike : Hmmm, es scheint nicht viel zu passieren
+[11:26] Ulrike : hilft seite neu laden?
+[11:27] Anja Gerber : Ja, hat bei mir geholfen, aber es dauerte trotzdem nochmal 5 min.
+[11:28] Julia Debernitz (WLB) : gibts nen präferierten browser?
+[11:28] Julia Debernitz (WLB) : ich habe jetzt firefox
+[11:29] Anja Gerber : Ich hab auch FF
+[11:29] Ulf Otto : bei mir hats auch mit neuladen funktioniert
+[11:29] Mark Hall : Sollte cross-browser problemlos funktionieren
+[11:30] Andreas Lueschow : Die geplante Agenda für heute steht jetzt auch in den geteilten Notizen
+[11:40] Ulrike : kann ich das dann in ein eigenes Notebook einfügen, oder immer auf dieses Notebook zugreifen?
+[11:41] Ulrike : ok! danke > schaue mir dann die Next Steps an
+[11:42] Nanette Rißler-Pipka : Open Archives Initiatives
+[11:50] Nanette Rißler-Pipka : Nach einem Timeout ist es wichtig alle Zeilen nochmal durchlaufen zu lassen: "Run" - sonst gibt es eine Fehlermeldung, weil der import nicht durchgeführt wurde
+[11:51] Frank Zöllner : Kann ich import-Befehle im oberen Feld später ergänzen?
+[11:51] Frank Zöllner : Ich sehe es gerade, Danke! ;)
+[11:53] Till Grallert : kurze Frage: max_records filtered auf dem client, d.h., ich lade immer das ganze dataset?
+[11:55] Till Grallert : Wie kann ich die Serialisierung der Records bestimmen? Geht das? JSON oder XML?
+[11:55] Till Grallert : danke
+[11:57] Andreas Lueschow : @Till: Die OAI-Schnittstelle gibt die Daten "häppchenweise" zurück, und wenn max_records=1 gesetzt ist dann werden z. B. nur 10 Datensätze geliefert und nur der erste ausgegeben. Es wird also nicht jedes Mal das gesamte Korpus ausgeliefert
+[11:57] Till Grallert : super. das ist für uns mit den begrenzten Verbindungen im Globalen Süden von ziemlicher Relevanz
+[12:00] Ulrike : habe gerade fehlermeldung
+[12:01] Ulrike : File "<ipython-input-10-a09c34cf836f>", line 3
+    print(record.metadata[http://www.loc.gov/METS/])
+                               ^
+SyntaxError: invalid syntax
+[12:12] Till Grallert : Wie ist es mit Lizenzen für die METS Daten? Kann ich einfach annehmen, dass ich die auch speichern darf, wenn sie über OAI-PMH bekommen kann?
+[12:12] Julia Debernitz (WLB) : Jetzt keine akute Frage, aber so grundsätzlich: gibt es irgendwo eine gute Anleitung, wie man als Anbieter die Daten so bereitstellt? bzw hat jemand erfahrungen mit open journal systems damit?
+[12:23] Ulrike : Kannst Du das Ergebnis noch erläutern, warum jetzt Titel doppelt sind, bitte
+[12:23] Birte Neubauer : Gibt es dann auch noch andere Formen der Daten wie z.b. dictionaries? Also muss man das auch prüfen?
+[12:27] Birte Neubauer : okay alles klar
+[12:31] Nanette Rißler-Pipka : wenn man das für dc_440.romance.languages_acl_free laufen lässt, ist die Liste erfreulich lang ;-) aber unübersichtlich
+[12:40] Ulrike : frage
+[12:48] Anja Gerber : Das mit dem Key ging ja echt superschnell :)
+[12:49] Andreas Lueschow : Ich muss mich jetzt leider verabschieden, bin aber morgen Nachmittag wieder am Start! Viel Spaß bis dahin!
+[12:50] Nanette Rißler-Pipka : Vielen Dank bis morgen
+[12:50] Salina Grünwald : Sorry, ich war abgelenkt, bis wann machen wir Pause?
+[12:51] ggoetz : 1345...
+[12:51] Salina Grünwald : Danke!
+[13:15] Aysoltan Gravina : ich muss heute den Workshop kurz zwischen 14:00 bis 14:30  Uhr verlassen (Kinderbetreuung)
+[13:20] Mark Hall : Überhaupt kein Problem und viel Spaß dabei!
+[13:49] Ulrike : A connection to the notebook server could not be established. The notebook will continue trying to reconnect. Check your network connection or notebook server configuration.
+[13:49] Aysoltan Gravina : bei mir ist auch das gleich Problem
+[13:49] Frank Zöllner : +1
+[13:54] Anja Gerber : Bei mir lädt auch nichts neu.
+[13:56] Shasha Li : Bei mir war auch das gleiche Problem. Ich habe die Seite einfach neu geladen, dann funktioniert es wieder.
+[13:56] Frank Zöllner : Hier läuft es wieder.
+[13:57] Ulrike : bei mir sieht es jetzt auch gut aus
+[14:00] ggoetz : Ich habe keine Ahnung was es da gibt.
+[14:00] Michael Riszovannij : lief bisher gut nachm ausloggen Service Unavailable :(
+[14:00] Anja Gerber : Meins ist beim stoppen abgestürzt.
+[14:02] Julia Debernitz (WLB) : ist geladen
+[14:02] Ulrike : 2021-03-22T13:01:56.602997Z [Warning] 0/8 nodes are available: 1 node(s) didn't match node selector, 7 Insufficient memory.
+Event log
+[14:03] Sinziana Paltineanu : hat geklappt
+[14:03] Salina Grünwald : Hier auch
+[14:03] Esther Menhard : hat geklappt
+[14:04] Anja Gerber : Bei mir lädt es nicht
+[14:04] Ulrike : still waiting...
+[14:05] Ulrike : es passiert was :)))
+[14:06] Julia Debernitz (WLB) : Danke :)
+[14:10] Anja Gerber : Fertig geladen :)
+[14:11] Ulrike : ist jetzt auf 3/4
+[14:13] Ulrike : yip!
+[14:13] Julia Debernitz (WLB) : Danke!
+[14:14] ggoetz : Mein Server startet seit 15 Minuten aber ist noch nicht da.
+[14:16] ggoetz : 021-03-22T13:13:55Z [Warning] Unable to attach or mount volumes: unmounted volumes=[volume-gxgoetz], unattached volumes=[volume-gxgoetz]: timed out waiting for the condition
+Event log
+[14:16] Mark Hall : Sollte gleich da sein
+[14:18] ggoetz : Danke!
+[14:21] Till Grallert : Vielen dank für den spannenden Workshop. Ich bin jetzt auch erstmal mit den Kindern unterwegs
+[14:29] Anja Gerber : Hat funktioniert
+[14:30] Nanette Rißler-Pipka : @Mark kannst du uns hören?
+[14:30] Julia Debernitz (WLB) : bei mir hat es auch funktioniert
+[14:30] Frank Zöllner : lt. .../tree habe ich jetzt einen Ordner "europeana_test" :)
+[14:31] ggoetz : NameError                                 Traceback (most recent call last)
+<ipython-input-9-010ad2bc0438> in <module>
+      1 reader = EuropeanaSearchReader(EUROPEANA_API_KEY, 'Gutzkow OR Zäunemann OR Heyse', profile='rich')
+----> 2 writer = JSONWriter('europeana_test', 'guid')
+      3 writer.write(reader)
+
+NameError: name 'JSONWriter' is not define
+[14:32] Ulrike : Sympatisch
+[14:33] ggoetz : ImportError                               Traceback (most recent call last)
+<ipython-input-11-8319196fa258> in <module>
+----> 1 from polymatheia.data.reader import JSONWriter
+ImportError: cannot import name 'JSONWriter' from 'polymatheia.data.reader' (/opt/conda/lib/python3.8/site-packages/polymatheia/data/reader.py)
+[14:33] Ulrike : Dann lernen wir jetzt nochmal wie wir die daten wiederfinden ;-)
+[14:33] Nanette Rißler-Pipka : https://metadata-tutorial.teaching.room3b.eu/user/nanetter/tree - Beispiel
+[14:33] Salina Grünwald : solange ln[*] da steht, rödelt es noch, wenn es durch ist erscheint statt des * eine Zahl
+[14:41] Esther Menhard : Bei mir wird ein NameError angezeigt:
+NameError                                 Traceback (most recent call last)
+<ipython-input-3-f59f20908a30> in <module>
+      1 fltr = ('true',)
+----> 2 filtered = RecordsFilter(reader, fltr)
+      3 count = 0
+      4 for record in filtered:
+      5     count = count + 1
+
+NameError: name 'reader' is not defined
+[14:42] Esther Menhard : Ist der Fall
+[14:42] Esther Menhard : Ah alles klar, danke
+[14:47] Ulrike : irgendwie erschreckend
+[14:55] Ulrike : können wir und dann auch anzeigen lassen, welche es sind? Kommt das noch?:)
+[14:57] Volker Haider : print (record) :)
+[14:58] Ulrike : danke!
+[14:59] Ulrike : aber das ist dann nur ein record der angezeigt wird?
+[15:02] ggoetz : Bei mir kommt bei allen Filtern 0. Gibt es was, was ich für später runterladen soll?
+[15:07] Aysoltan Gravina : irgendwie startet mein Jupyter nicht?
+[15:08] Nanette Rißler-Pipka : +1 dauert nach wie vor...
+[15:11] Julia Eibinger : ich muss mich leider zu einer LV verabschieden. danke für heute und bis morgen!
+[15:12] Mark Hall : Viel spaß
+[15:14] Ulrike : meins hat sich beim letzten Code aufgehängt
+[15:14] Ulrike : da steht seit einigen minuten *
+[15:15] ggoetz : Oh, ich wurde zurückgesetzt auf "'Metadata rule the world!'"
+[15:15] ggoetz : Im Verlauf...
+[15:15] Ulrike : LOL (das ist jetzt irgendwie ironisch ;-)
+[15:15] ggoetz : Ja!
+[15:17] Anke Taube : Bei mir auch mit '#########'
+[15:18] Anke Taube : das ist es :-)
+[15:24] ggoetz : Bei mir kommt keine Ausgabe
+[15:26] Julia Debernitz (WLB) : bei mir ist sehr lang das * und auch keine Ausgabe
+[15:27] Welcome to <b>Metadaten Workshop AG ZZ</b>!<br /><br />For help on using BigBlueButton see these (short) <a><u>tutorial videos</u></a>.<br /><br />To join the audio bridge click the phone button.  Use a headset to avoid causing background noise for others.<br /><br /><br /><br />To join this meeting by phone, dial:<br />  0551-288786781<br />Then enter 91741 as the conference PIN number.<br />To mute and unmute yourself as a phone user press 0.
+[15:28] Julia Debernitz (WLB) : also er rechnet einfach schon seeehr lang
+[15:29] Julia Debernitz (WLB) : mit stop und start gin es
+[15:29] Ulrike : Verändert das was wir gerade machen die gespeicherten Daten ?
+[15:29] Julia Debernitz (WLB) : ging es
+[15:30] Ulrike : ah, das ist gut zu wissen!
+[15:40] Martin Dröge : Kann ich die JSON-Daten direkt in einen Pandas-Dataframe einlesen?
+[15:40] ggoetz : Benutzen wir morgen wieder Jupyter und Europeana?
+[15:41] Martin Dröge : Ok Danke, hatte ich mir so schon gedacht...
+[15:42] ggoetz : Wei merke ich denn, dass er heruntergalden wurde?
+[15:42] Esther Menhard : Bei mir funktionierte alles
+[15:42] Jorina Fenner : Bei mir hat alles super geklappt. Danke! :))
+[15:42] Julia Debernitz (WLB) : bei mir auch :)
+[15:43] Salina Grünwald : https://metadata-tutorial.teaching.room3b.eu/user/DEIN_USERNAME/tree
+[15:43] Birte Neubauer : ebenso! :) Danke!
+[15:43] Mark Hall : https://metadata-tutorial.teaching.room3b.eu/user/ggoetz/tree
+[15:43] Salina Grünwald : Bei mir  hat auch alles gefunzt
+[15:43] Kathi Woitas : Bei mir fuktioniert das Speichern nicht mehr, und deswegen wohl auch nicht das Herunterladen des Notebooks. Vielleicht weil der Speicher voll ist (gab Meldung beim Europenana-Download). Leider geht File-Löschen auch nicht, weil Ordner gefüllt sind. GIbt es hier eine Lösung?
+[15:45] Ulrike : hat soweit geklappt! super erklärt, danke Mark
+[15:45] Frank Zöllner : Sollten wir das Notebook sichern, oder bleiben die Daten für morgen erhalten?
+[15:45] Kathi Woitas : Gibt es für das Löschen des Europeana-Ordners eine Lösung? Können Sie das vielleicht machen?
+[15:46] Ulrike : Vielleicht noch runterladen der bereinigten Version erklären, oder vielleicht besser morgen...
+[15:47] Ulrike : Bis morgen!
+[15:47] Anja Gerber : Bei mir ist Service unavailable... Geht auch nichts mehr mit Herunterladen.
+[15:47] Torsten Roeder : Grundsätzlich wäre ja auch die Nutzung einer lokalen Python-Installation denkbar, falls das eine Lösung darstellt? Natürlich dann ohne den Notebook-Komfort.
+[15:47] Shasha Li : Vielen Dank und ich sage schon mal Tschüss:) Bis morgen!
+[15:48] Salina Grünwald : Danke erst mal, und bis morgen!
+[15:48] ggoetz : Ja, danke für die Unterstützung und bis morgen
+[15:49] Birte Neubauer : Vielen Dank & bis morgen :)
+[15:49] Martin Dröge : Vielen Dank und bis morgen!
+[15:49] Esther Menhard : Herzlichen Dank für das gute Tutorial und bis morgen.
+[15:49] Ulrike : Gut, dann bis morgen!!!
+[15:49] Michael Riszovannij : danke und bis morgen :)
+[15:49] Anke Taube : Danke und bis morgen :-)
+[15:49] Anja Gerber : Dankeschön und bis morgen :)
+[15:49] Sinziana Paltineanu : Vielen Dank!
+[15:49] Hüsniye Coşkun : danke, bis morgen :)
+[15:50] Oliver Mahrle : Bei mir hat alles funktioniert. Vielen Dank und bis morgen
+[15:50] Julia Debernitz : Vielen Dank und bis morgen!
+[15:50] Frank Zöllner : Danke für die schöne Einführung!
+[15:50] Ulf Otto : Vielen Dank und bis morgen!

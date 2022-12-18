@@ -1,90 +1,104 @@
-1\. \[AG Zeitungen & Zeitschriften\](index.html) 2. \[AG Zeitungen &
-Zeitschriften Home\](108141917.html) 3. \[Workshop-Reihe
-"Methoden"\](115182944.html) 4.
-\[Ressourcen\](Ressourcen_139466517.html) \# <span id="title-text"> AG
-Zeitungen & Zeitschriften : Metadatenformate </span> Created by <span
-class="author"> Andreas Lüschow</span>, last modified on Sep 07, 2020
-\## Allgemeines Kurzer Überblick über gängige Formate auf
-forschungsdaten.info: <a
-href="https://www.forschungsdaten.info/themen/aufbereiten-und-veroeffentlichen/bibliographische-metadaten/"
-class="external-link"
-rel="nofollow">https://www.forschungsdaten.info/themen/aufbereiten-und-veroeffentlichen/bibliographische-metadaten/</a>
-<a href="https://www.ifla.org/book/export/html/8817"
-class="external-link"
-rel="nofollow">https://www.ifla.org/book/export/html/8817</a>
-<a href="https://rd-alliance.github.io/metadata-directory/standards/"
-class="external-link"
-rel="nofollow">https://rd-alliance.github.io/metadata-directory/standards/</a>
-\## METS
-<a href="https://www.loc.gov/standards/mets/" class="external-link"
-rel="nofollow">https://www.loc.gov/standards/mets/</a> \## MODS
-<a href="https://www.loc.gov/standards/mods/" class="external-link"
-rel="nofollow">https://www.loc.gov/standards/mods/</a> Beispiel für ein
-Anwendungsprofil: <a
-href="https://dfg-viewer.de/fileadmin/groups/dfgviewer/MODS-Anwendungsprofil_2.3.1.pdf"
-class="external-link"
-rel="nofollow">https://dfg-viewer.de/fileadmin/groups/dfgviewer/MODS-Anwendungsprofil_2.3.1.pdf</a>
-MODS Elements and Attributes (ausführlicher):
-<a href="http://www.loc.gov/standards/mods/userguide/generalapp.html"
-class="external-link"
-rel="nofollow">http://www.loc.gov/standards/mods/userguide/generalapp.html</a>
-Detaillierte Beschreibung der Elemente: <a
-href="https://www.loc.gov/standards/mods/v3/mods-userguide-elements.html"
-class="external-link"
-rel="nofollow">https://www.loc.gov/standards/mods/v3/mods-userguide-elements.html</a>
+<span id="allgemeines"></span>
+
+## Allgemeines
+
+<span>Kurzer Überblick über gängige Formate auf forschungsdaten.info:
+</span><https://www.forschungsdaten.info/themen/aufbereiten-und-veroeffentlichen/bibliographische-metadaten/>
+
+<https://www.ifla.org/book/export/html/8817>
+
+<https://rd-alliance.github.io/metadata-directory/standards/>
+
+<span id="mets"></span>
+
+## METS
+
+<https://www.loc.gov/standards/mets/>
+
+<span id="mods"></span>
+
+## MODS
+
+<https://www.loc.gov/standards/mods/>
+
+Beispiel für ein Anwendungsprofil:
+<https://dfg-viewer.de/fileadmin/groups/dfgviewer/MODS-Anwendungsprofil_2.3.1.pdf>
+
+<span>MODS Elements and Attributes (ausführlicher):
+</span><http://www.loc.gov/standards/mods/userguide/generalapp.html>
+
+Detaillierte Beschreibung der Elemente:
+<https://www.loc.gov/standards/mods/v3/mods-userguide-elements.html>
+
 Übersicht über Elemente in MODS und deren erlaubte Beziehungen (weniger
-ausführlich):
-<a href="https://www.loc.gov/standards/mods/mods-outline-3-7.html"
-class="external-link"
-rel="nofollow">https://www.loc.gov/standards/mods/mods-outline-3-7.html</a>
-\## ALTO
-<a href="https://www.loc.gov/standards/alto/" class="external-link"
-rel="nofollow">https://www.loc.gov/standards/alto/</a> \## Dublin Core
-<a
-href="https://www.dublincore.org/specifications/dublin-core/dces/1999-07-02/"
-class="external-link"
-rel="nofollow">https://www.dublincore.org/specifications/dublin-core/dces/1999-07-02/</a>
-Übersicht über Elemente: <a
-href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/2008-01-14/"
-class="external-link"
-rel="nofollow">https://www.dublincore.org/specifications/dublin-core/dcmi-terms/2008-01-14/</a>
-\# XML-Schema-Dateien der o. g. Formate METS:
-<a href="https://www.loc.gov/standards/mets/mets.xsd"
-class="external-link"
-rel="nofollow">https://www.loc.gov/standards/mets/mets.xsd</a> -
-Schema-Dokumentation:
-<a href="https://mets.github.io/METS_Docs/mets.html"
-class="external-link"
-rel="nofollow">https://mets.github.io/METS_Docs/mets.html</a> -
-Annotationen/Dokumentation im Schema enthalten MODS:
-<a href="http://www.loc.gov/standards/mods/v3/mods-3-7.xsd"
-class="external-link"
-rel="nofollow">http://www.loc.gov/standards/mods/v3/mods-3-7.xsd</a> -
-Im Schema selbst keine ausreichenden Annotationen/Dokumentation
-enthalten ALTO:
-<a href="https://www.loc.gov/standards/alto/v4/alto-4-1.xsd"
-class="external-link"
-rel="nofollow">https://www.loc.gov/standards/alto/v4/alto-4-1.xsd</a> -
-Annotationen/Dokumentation im Schema enthalten DC: Schemas hier:
-<a href="https://www.dublincore.org/schemas/xmls/" class="external-link"
-rel="nofollow">https://www.dublincore.org/schemas/xmls/</a> - Im Schema
-selbst keine ausreichenden Annotationen/Dokumentation enthalten \#
-Mapping zwischen den Formaten MARC 21 to MODS 3.6:
-<a href="http://www.loc.gov/standards/mods/mods-mapping.html"
-class="external-link"
-rel="nofollow">http://www.loc.gov/standards/mods/mods-mapping.html</a>
-\# Anwendungsprofile Definition: <a
-href="https://pro.deutsche-digitale-bibliothek.de/glossar/anwendungsprofil"
-class="external-link"
-rel="nofollow">https://pro.deutsche-digitale-bibliothek.de/glossar/anwendungsprofil</a>
-DDB (METS/MODS): <a
-href="https://wiki.deutsche-digitale-bibliothek.de/display/DFD/Anwendungsprofile+und+Best+Practice+Guides"
-class="external-link"
-rel="nofollow">https://wiki.deutsche-digitale-bibliothek.de/display/DFD/Anwendungsprofile+und+Best+Practice+Guides</a>
-\# Mapping von Datum → Metadatenfeld Hier zwar Feld → Inhalt, aber evtl.
-wiederverwendbar: <a
-href="https://wiki.deutsche-digitale-bibliothek.de/display/DFD/Beispiele"
-class="external-link"
-rel="nofollow">https://wiki.deutsche-digitale-bibliothek.de/display/DFD/Beispiele</a>
-Document generated by Confluence on Dec 12, 2022 09:50
-\[Atlassian\](http://www.atlassian.com/)
+ausführlich): <https://www.loc.gov/standards/mods/mods-outline-3-7.html>
+
+<span id="alto"></span>
+
+## ALTO
+
+<https://www.loc.gov/standards/alto/>
+
+<span id="dublin-core"></span>
+
+## Dublin Core
+
+<https://www.dublincore.org/specifications/dublin-core/dces/1999-07-02/>
+
+Übersicht über Elemente:
+<https://www.dublincore.org/specifications/dublin-core/dcmi-terms/2008-01-14/>
+
+<span id="xml-schema-dateien-der-o.-g.-formate"></span>
+
+# XML-Schema-Dateien der o. g. Formate
+
+METS: <https://www.loc.gov/standards/mets/mets.xsd>
+
+- Schema-Dokumentation: <https://mets.github.io/METS_Docs/mets.html>
+- Annotationen/Dokumentation im Schema enthalten
+
+MODS: <http://www.loc.gov/standards/mods/v3/mods-3-7.xsd>
+
+- Im Schema selbst keine ausreichenden Annotationen/Dokumentation
+  enthalten
+
+ALTO: <https://www.loc.gov/standards/alto/v4/alto-4-1.xsd>
+
+- Annotationen/Dokumentation im Schema enthalten
+
+DC: Schemas hier: <https://www.dublincore.org/schemas/xmls/>
+
+- Im Schema selbst keine ausreichenden Annotationen/Dokumentation
+  enthalten
+
+<span id="mapping-zwischen-den-formaten"></span>
+
+# Mapping zwischen den Formaten
+
+MARC 21 to MODS 3.6:
+<http://www.loc.gov/standards/mods/mods-mapping.html>
+
+<span id="anwendungsprofile"></span>
+
+# Anwendungsprofile
+
+Definition:
+<https://pro.deutsche-digitale-bibliothek.de/glossar/anwendungsprofil>
+
+DDB (METS/MODS):
+<https://wiki.deutsche-digitale-bibliothek.de/display/DFD/Anwendungsprofile+und+Best+Practice+Guides>
+
+<span id="mapping-von-datum-metadatenfeld"></span>
+
+# Mapping von Datum → Metadatenfeld
+
+<span>Hier zwar Feld → Inhalt, aber evtl. wiederverwendbar:
+</span><https://wiki.deutsche-digitale-bibliothek.de/display/DFD/Beispiele>
+
+  
+
+  
+
+  
+
+  

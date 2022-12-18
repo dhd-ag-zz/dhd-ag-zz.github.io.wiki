@@ -1,0 +1,127 @@
+bei Liste der OAI-Schnittstellen ergänzen:
+http://services.dnb.de/oai2/repository
+
+Andere OAI mittelweile ohne Anmeldung zugänglich: https://services.dnb.de/oai
+/repository?verb=Identify
+
+
+Geteilte Notizen
+Link zum Tutorial: https://metadata-tutorial.teaching.room3b.eu 
+
+ DHd AG Zeitungen & Zeitschriften
+https://dhd-ag-zz.github.io/
+
+Agenda 23.03.
+
+10:00 - 10:20
+Willkommen
+
+10:20-11:30
+Code-along Datenanalyse
+
+11:30-11:45 
+Pause
+
+11:45-12:45
+Code-along Datenvisualisierung
+
+12:45-13:00
+Vorstellung Hands-on
+
+13:00-14:00
+Mittagspause
+
+14:00-15:30
+Hands-on / individuelles Arbeiten mit Unterstützung in Breakout Rooms
+
+15:30-16:15
+Hands-on Präsentationen (2 Minuten pro Person)
+
+16:15-16:45
+Publikation und Nachnutzung
+
+16:45-17:00
+Abschluss
+
+
+Notizen zum Workshop
+
+Einführender Vortrag: "METS, MODS & Co. - Wo sind meine Metadaten?"
+
+        * Präsentation zu finden hier: https://aluesch.pages.gwdg.de/reveal_presentations/talks/2021_03_22-vDHd/ (Navigation mit den Pfeiltasten der Tastatur)
+        * Blogpost (weniger Rumgeklicke nötig) hier: https://aluesch.pages.gwdg.de/more-metadata-nikola/posts/mets-mods-co-wo-sind-meine-metadaten/
+
+Kommentare:
+        *     Metadaten-Schemata passen oft nicht zur Forschungsfrage -> Problem kann jedoch auch nicht durch neue Schemata gelöst werden (s. bereits existierende Anzahl an Schemata/Standards in: http://jennriley.com/metadatamap/seeingstandards.pdf )
+        * Metadaten werden von digitalen Portalen/Bibliotheken oft für den einzelnen Eintrag angezeigt, aber selten als gesamter "Katalog" über eine Schnittstelle; außerdem enthält die "bibliographische Info" oft nicht die gesuchte Infromation wie Autoren, Artikel, Inhaltsverzeichnisse...
+        * Verständnis für hierarchische Struktur von Metadaten, die bei Zeitungen/Zeitschriften besonders komplex sein muss (Titel, Jahrgang, Heft, Artikel...): Ankersätze (Bedarf: Erklärung?)
+        * Niemand möchte sich lesend durch XML-Dateien (METS/MODS Metadaten) wühlen...
+        * Direkte Rückfrage/Kommunikation beim Datenangeber ist empfehlenswert: wird die von mir gesuchte Information überhaupt in den vorhandenen Metadaten gespeichert?
+        * Fokus auf administrative und strukturelle Metadaten: doch generell gilt, dass nicht alle möglichen Metadatenfelder gefüllt werden: notwendige und optionale Metadaten: Rückfrage: Layoutinformation?
+        * komplex, weil METS/MODS viele unterschiedliche Datenquellen verlinkt: z.B. fileSec: Hier wäre auch der Verweis auf möglich vorhandenen Volltext zu finden: OCR
+        * deskriptive Metadaten werden auch nur über Verlinkung auf MODS dargestellt: Beispiele für deskriptive Metadaten? Language, publisher, title; s. auch hier: https://www.digitisednewspapers.net/maps/content/ und https://www.digitisednewspapers.net/maps/descriptive/
+        * Desiderat: eine Übersicht: welche Informationen sind generell in den Metadaten enthalten und wo sind diese versteckt
+        * Interessant auch die Kategorie User-generated-metadata im Atlas
+
+        Vielleicht noch zur Ergänzung zum Verständnis von Metadaten in der Bibliothekswelt. Dort werden verschiedne Metadaten-Standards kombiniert, um die sog. "bibliografische Kontrolle" herzustellen. Kombiniert werden: 1. Metadatenschemata
+        (Definition eines Metadatensatzes bzw. der Metadatenelemente, die in diesem Metadatenset zusammengefasst sind, z.B. Dublin Core),
+        2. Datenwertstandards (welche die möglichen Attributwerte für die Metadatenelemente festlegen, z.B. GND), 3. Erschließungsstandards
+        (welche die Ableitung der Metadaten vom Objekt reglementieren, z.B. RDA), 4. Kodierungsstandards (z.B. MARCxml).
+
+FRAGEN für spätere Diskussion:
+    Jetzt keine akute Frage, aber so grundsätzlich: gibt es irgendwo eine gute Anleitung, wie man als Anbieter die Daten so bereitstellt? bzw hat jemand erfahrungen mit open journal systems damit? (Julia Debernitz)
+
+        Was ist der Vorteil von Python gegenüber XQuery/XSLT im Umgang mit XML? Ich könnte mir ja über OAI-PMH die Datensätze ziehen und dann lokal alles mit X-Technologien machen (die ich besser beherrsche als Python). (Till)
+        
+        
+def map_language(record):
+    if record.lang == 'ger' or record.lang == 'deu' or record.lang == 'Deutsch' or record.lang == 'German':
+        return 'de'
+    elif record.lang == 'hun':
+        return 'hu'
+    elif record.lang == 'swe':
+        return 'sv'
+    elif record.lang == 'pol':
+        return 'pl'
+    elif record.lang == 'fre' or record.lang == 'fra':
+        return 'fr'
+    elif record.lang == 'cat':
+        return 'ca'
+    elif record.lang == 'lat':
+        return 'la'
+    elif record.lang == 'ita':
+        return 'it'
+    elif record.lang == 'nld' or record.lang == 'Dutch':
+        return 'nl'
+    elif record.lang == 'dan' or record.lang == 'Danish':
+        return 'da'
+    elif record.lang == 'ell' or record.lang == 'gre':
+        return 'el'
+    elif record.lang == 'eng':
+        return 'en'
+    elif record.lang == 'heb':
+        return 'he'
+    elif record.lang == 'spa':
+        return 'es'
+    elif record.lang == 'lit':
+        return 'lt'
+    return record.lang
+
+
+FRAGEN:
+    Jetzt habe ich doch noch eine Frage zum XMLWriter aus polytheia: Der scheint a) nicht einfach die Daten, die von OAI-PMH als METS kommen, lokal zu speichern,
+
+Ti
+Till Grallert(offline)
+14:08
+sondern JSON oder ein internes Datenformat als XML zu serialisieren. Dabei werden dann keine Namespaces und Attribute mehr unterstützt
+
+Ti
+Till Grallert(offline)
+14:08
+Beispiel-Output: <httpwww.loc.govMETSmets>
+<_attrib>
+<OBJID/>
+<xsi_schemaLocation>http://www.loc.gov/standards/premis/ http://www.loc.gov/standards/premis/v2/premis-v2-0.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-5.xsd http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd http://www.loc.gov/standards/mix/ http://www.loc.gov/standards/mix/mix.xsd</xsi_schemaLocation>
+</_attrib>
+<mets_metsHdr>

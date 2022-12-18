@@ -1,0 +1,75 @@
+
+Allgemeines
+
+Telefoneinwahl in die Konferenz: 0551-288786781
+PIN: 91741
+(mit "0" schaltet man sich am Telefon stumm/laut)
+
+DHd AG Zeitungen & Zeitschriften
+https://dhd-ag-zz.github.io/
+
+Agenda 22.03.
+
+09:00 - 09:30
+Willkommen / Vorstellung
+
+09:30 - 10:30
+METS, MODS und Co. - Wo sind meine Metadaten? Grundlagen, Standards, Schwierigkeiten
+
+10:30 - 10:45
+Technisches Setup
+
+10:45 - 11:15
+Pause
+
+11:15 - 12:00
+Code-along OAI-PMH - Zugriff und Sets
+
+12:00 - 13:00
+Mittagspause
+
+13:00 - 13:45
+Code-along Europeana API
+
+13:45 - 14:15
+Code-along Lokale Daten Filtern
+
+14:15 - 14:30
+Pause
+
+14:30 - 15:45
+Code-along Datenextraktion - Datenkonvertierung
+
+15:45 - 16:00
+Wrap-up
+
+
+Notizen zum Workshop
+
+Einführender Vortrag: "METS, MODS & Co. - Wo sind meine Metadaten?"
+
+	* Präsentation zu finden hier: https://aluesch.pages.gwdg.de/reveal_presentations/talks/2021_03_22-vDHd/ (Navigation mit den Pfeiltasten der Tastatur)
+	* Blogpost (weniger Rumgeklicke nötig) hier: https://aluesch.pages.gwdg.de/more-metadata-nikola/posts/mets-mods-co-wo-sind-meine-metadaten/
+
+Kommentare:
+	*     Metadaten-Schemata passen oft nicht zur Forschungsfrage -> Problem kann jedoch auch nicht durch neue Schemata gelöst werden (s. bereits existierende Anzahl an Schemata/Standards in: http://jennriley.com/metadatamap/seeingstandards.pdf )
+	* Metadaten werden von digitalen Portalen/Bibliotheken oft für den einzelnen Eintrag angezeigt, aber selten als gesamter "Katalog" über eine Schnittstelle; außerdem enthält die "bibliographische Info" oft nicht die gesuchte Infromation wie Autoren, Artikel, Inhaltsverzeichnisse...
+	* Verständnis für hierarchische Struktur von Metadaten, die bei Zeitungen/Zeitschriften besonders komplex sein muss (Titel, Jahrgang, Heft, Artikel...): Ankersätze (Bedarf: Erklärung?)
+	* Niemand möchte sich lesend durch XML-Dateien (METS/MODS Metadaten) wühlen...
+	* Direkte Rückfrage/Kommunikation beim Datenangeber ist empfehlenswert: wird die von mir gesuchte Information überhaupt in den vorhandenen Metadaten gespeichert?
+	* Fokus auf administrative und strukturelle Metadaten: doch generell gilt, dass nicht alle möglichen Metadatenfelder gefüllt werden: notwendige und optionale Metadaten: Rückfrage: Layoutinformation?
+	* komplex, weil METS/MODS viele unterschiedliche Datenquellen verlinkt: z.B. fileSec: Hier wäre auch der Verweis auf möglich vorhandenen Volltext zu finden: OCR
+	* deskriptive Metadaten werden auch nur über Verlinkung auf MODS dargestellt: Beispiele für deskriptive Metadaten? Language, publisher, title; s. auch hier: https://www.digitisednewspapers.net/maps/content/ und https://www.digitisednewspapers.net/maps/descriptive/
+	* Desiderat: eine Übersicht: welche Informationen sind generell in den Metadaten enthalten und wo sind diese versteckt
+	* Interessant auch die Kategorie User-generated-metadata im Atlas
+
+	Vielleicht noch zur Ergänzung zum Verständnis von Metadaten in der Bibliothekswelt. Dort werden verschiedne Metadaten-Standards kombiniert, um die sog. "bibliografische Kontrolle" herzustellen. Kombiniert werden: 1. Metadatenschemata
+	(Definition eines Metadatensatzes bzw. der Metadatenelemente, die in diesem Metadatenset zusammengefasst sind, z.B. Dublin Core),
+	2. Datenwertstandards (welche die möglichen Attributwerte für die Metadatenelemente festlegen, z.B. GND), 3. Erschließungsstandards
+	(welche die Ableitung der Metadaten vom Objekt reglementieren, z.B. RDA), 4. Kodierungsstandards (z.B. MARCxml).
+
+FRAGEN für spätere Diskussion:
+    Jetzt keine akute Frage, aber so grundsätzlich: gibt es irgendwo eine gute Anleitung, wie man als Anbieter die Daten so bereitstellt? bzw hat jemand erfahrungen mit open journal systems damit? (Julia Debernitz)
+
+	Was ist der Vorteil von Python gegenüber XQuery/XSLT im Umgang mit XML? Ich könnte mir ja über OAI-PMH die Datensätze ziehen und dann lokal alles mit X-Technologien machen (die ich besser beherrsche als Python). (Till)
+

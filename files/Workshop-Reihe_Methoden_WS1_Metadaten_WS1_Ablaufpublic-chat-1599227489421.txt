@@ -1,0 +1,144 @@
+
+            [11:03] Nanette Rißler-Pipka : https://www.yotribe.com/r?id=41cb19-036qo
+[11:12] Nanette Rißler-Pipka : Ich hoffe alle finden wieder in den Raum zurück. Ich habe die Konferenz neu gestartet, um zwei getrennte Aufzeichnungen zu ermöglichen... Der Chat ist gespeichert.
+[11:23] Matthias : kann man an beiden achsen die absoluten zahlen darstellen?
+[11:26] Matthias : okay, danke.
+[11:41] Szabó Judit : Können Visualisierungen dabei helfen, um einschätzen zu können, ob der Datensatz repräsentativ ist? Vielleich eine dumme Frage...
+[11:42] Szabó Judit : Ich habe gemeint, lässt sich der lästige Statistikteil einsparen?
+[11:42] Szabó Judit : Danke!
+[11:43] Nanette Rißler-Pipka : was unterscheiden wir konkret bei TEXT, IMAGE, SOUND? Die Titelzuordnung oder den mime type in den Metadaten?
+[11:43] Torsten : Visualisierungen helfen nach meiner Erfahrung immer ganz gut dabei, einen allgemeinen Überblick über einen Datensatz zu bekommen, ggf. entdeckt man dort z.B. "Ausreißer" (die man dann rauswerfen bzw. gesonders behandeln muss) besser als in Tabellen/Listen
+[11:44] Szabó Judit : Alles klar!
+[11:51] Christian Sieg : Wäre es nicht gut, wenn wir die Gruppen ein wenig nach dem Stand bzw. dem Feld des Forschungsprojekts aufteilen würden. Ich habe beispielsweise noch sehr basale Probleme: Wo finde ich die Daten in den METS, die ich benötige? Gibt es diese Daten (beispielsweise: Inhaltsverzeichnisse) in den von mir ausgewählten Zeitschriften überhaupt?
+[11:52] Matthias : frage: wie komme ich an den filetree, wenn ich meine daten lokal über docker geladen habe?
+[11:53] Vojtěch Malínek : Leider ich sollte mich jetzt verabschieden und kann nicht wieter teilnehmen, weil ich meine Tochter aus dem Kindergarten abzuholen sollte und dann "babysitten" muss. Danke für inspirativ Workshop und schönes Wochenende zu alle!
+[11:53] Andreas Lueschow : Alles klar, schönes Wochenende, Vojtech!
+[11:55] Simon Rebohm : Meine persönliche Idee wäre folgende: Ich würde versuchen Daten über OAI zu den Miscellanea (med. Zeitschrift, 17. Jh.) zu ziehen und dort mit einer basalen Frage an die Auswertung gehen, z.B. Identifikation von Vielschreibern.
+[11:55] Mark : Viel Spaß mit den Kindern
+[11:55] Matthias : lokal: http://127.0.0.1:8888/tree
+[11:55] Hannes Fischer : @simon Dieser Fall würde mich auch interessieren
+[11:57] Katharina Brückmann : Ja
+[11:57] Matthias : yep
+[11:57] Jörg Lehmann : ja
+[11:57] Harald Lordick : ja
+[11:57] Tinghui Duan : ja
+[11:57] Malte Windrath : yo
+[11:57] Hendrikje Schauer : Ja!
+[11:57] Lea Müller-Dannhausen : ja
+[11:57] Angela Vorndran : ja
+[11:57] Hannes Fischer : habe keinen Sound mehr
+[11:57] Hannes Fischer : wurde was gefragt?
+[11:57] Szabó Judit : bei mir gibt's keinen Ton mehr
+[11:57] Nanette Rißler-Pipka : nochmal neu einwählen?
+[11:57] Andreas Lueschow : Evtl. unten mittig auf den Telfonhörer klicken um den TOn wieder zu aktivieren?
+[11:58] Hannes Fischer : ok, läuft wieder
+[11:58] Tinghui Duan : Ich bin aus dem Gruppenraum ausgeflogen. Kann jemand mich wieder einlassen?
+[11:59] Nanette Rißler-Pipka : Du kannst einfach beitreten
+[11:59] Jozef Tancer : Vielleicht könnte man eine Gruppe für "Anfänger" einrichten, wo man noch ein wenig die basics übt und noch keiner konkreten Fragestellung nachgeht...
+[11:59] Jozef Tancer : ok
+[12:00] Harald Lordick : ich höre mark
+[12:00] Mark : Genau so ist es
+[12:00] Nanette Rißler-Pipka : ich nichr
+[12:00] Nanette Rißler-Pipka : gehe kurz raus und komme wieder
+[12:00] Nanette Rißler-Pipka : jetzt höre ich euch wieder
+[12:01] Tinghui Duan : Für meine Zeitschrift habe ich leider kein OAI-Schnittstelle gefunden. Die Metadaten sind allerdings als JSON local gespeichert. Deswegen würde ich auf Statistics und Visualisierung fokussieren.
+[12:01] Jörg Lehmann : Ich würde meiner Nosotros-Fragestellung nachgehen wollen, auch allein - Andreas, würdest Du für Nachfragen dazu bereitstehen?
+[12:01] Andreas Lueschow : @Jörg, klar
+[12:01] Szabó Judit : Bei mir gibt es immer noch keinen Ton, habe den Raum verlassen, es hat aber nichts geholfen. Ich verabschiede mich kurz
+[12:02] Katharina Brückmann : Ich würde auch selber ein bisschen auszuprobieren und ggf. Fragen in den Hauptraum stellen (?)
+[12:03] Katharina Brückmann : *ausprobieren
+[12:05] Matthias : blöde frage: wo finde ich die liste mit den räumen?
+[12:05] Hannes Fischer : "Geteilte Notizen"
+[12:05] Tinghui Duan : shared notes
+[12:05] Mark : Taucht gleich auf, wenn Nanette den Raum angelegt hat
+[12:05] Katharina Brückmann : Unter "Geteilte Notizen"
+[12:05] Tinghui Duan : oben links
+[12:05] Matthias : ja, aber gibts da links?
+[12:08] Welcome to <b>Metadaten Workshop AG ZZ</b>!<br><br>For help on using BigBlueButton see these (short) <a href="http://www.bigbluebutton.org/html5" target="_blank"><u>tutorial videos</u></a>.<br><br>To join the audio bridge click the phone button.  Use a headset to avoid causing background noise for others.<br><br><br><br>To join this meeting by phone, dial:<br>  0551-28878675<br>Then enter 29184 as the conference PIN number.<br>To mute and unmute yourself as a phone user press 0.
+[12:08] Jörg Lehmann : Ich geh jetzt auch mal Mittag machen ...
+[12:58] Andreas Lueschow : In meinem Breakout-Raum steht, dass er in 49 Minuten abläuft ...
+[12:58] Nanette Rißler-Pipka : Ja, ich schaue mal wie ich das verlängern kann, habe mich wohl um eine 0 vertippt beim Anlegen ;-)
+[13:00] Nanette Rißler-Pipka : Das lässt sich jetzt nicht ändern. Wir kommen dann einfach nach Ablauf zurück sagen kurz Hallo und ich eröffne die Räume sofort wieder, okay?
+[13:02] Mark : Okidoki
+[13:05] Jozef Tancer : Darf  ich fragen, wann wir wieder beginnen?
+[13:10] Nanette Rißler-Pipka : jetzt :-)
+[13:13] Mark : :-)
+[13:26] Marjam Trautmann : ich kann nicht mehr mit Ton beitreten, seltsam; Mark ich würde dich eigentlich gerne was fragen. Ich versuche es nochmal
+[13:28] Marjam Trautmann : https://digi.ub.uni-heidelberg.de/cgi-bin/digioai.cgi?verb=ListIdentifiers&metadataPrefix=oai_dc
+[13:29] Marjam Trautmann : view-source:http://digi.ub.uni-heidelberg.de/diglitData4/mets/sturm.xml
+[13:30] Mark : https://digi.ub.uni-heidelberg.de/cgi-bin/digioai.cgi
+[13:42] Mark : record = next(iter(reader))
+[13:43] Mark : https://requests.readthedocs.io/en/master/
+[13:45] Mark : Bin kurz was mittagessen
+[13:47] Nanette Rißler-Pipka : Breakout-Räume sind wieder da
+[13:50] Katharina Brückmann : @Mark: Bist du wieder da?
+[13:53] Hannes Fischer : Mark ist afk=
+[13:53] Hannes Fischer : ?
+[13:54] Hannes Fischer : ah, ok
+[13:54] Mark : Bin wieder da
+[14:06] Simon Rebohm : Ich hätte noch mal eine Verständnisfrage, wenn Zeit ist.
+[14:07] Hannes Fischer : reader = OAIRecordReader('http://ds.ub.uni-bielefeld.de/viewer/oai/', max_records=10)
+for record in reader:
+    print(record.metadata)
+[14:12] Mark : reader = OAIRecordReader('http://ds.ub.uni-bielefeld.de/viewer/oai/', max_records=10)
+for record in reader:
+    print(record.metadata['{http://www.openarchives.org/OAI/2.0/oai_dc/}dc'].dc_subject._text)
+[14:12] Mark : fltr = ('eq', ['metadata', '{http://www.openarchives.org/OAI/2.0/oai_dc/}dc', 'dc_subject', '_text'], 'zeitschriftenderaufklrung')
+filtered = RecordsFilter(reader, fltr)
+for record in filtered:
+    print(record.metadata['{http://www.openarchives.org/OAI/2.0/oai_dc/}dc'].dc_subject._text)
+[14:20] Nanette Rißler-Pipka : Habe auch eine Frage aus dem anderen Raum:  warum hat die digitzeitschriften Schnittstelle nur ein max_records=25 es gibt doch viel mehr Titel...
+[14:36] Szabó Judit : Ich habe auch eine Frage zu den Records, die in Tabellenform (df) nach dem Transformation  der Daten erscheinen. Kann man irgendwie in diesem Teil des Codes erkunden, worauf diese Records verweisen? Was diese Records sind?
+[14:37] Andreas Lueschow : Ich kann auch 50 laden ...
+[14:39] Andreas Lueschow : Gleich kommt ein Treffer mit ur einer dmdSec ... wetten?
+[14:39] Andreas Lueschow : Oder so :)
+[14:47] Nanette Rißler-Pipka : Wir treffen uns um 15 Uhr wieder im Hauptraum
+[14:54] Katharina Brückmann : Kann das "or" beim Filtern mehr als 2 Varianten aufnehmen?
+[14:54] Katharina Brückmann : Danke :)
+[14:58] Katharina Brückmann : ^^
+[15:01] Tinghui Duan : anscheinend nicht ...
+[15:01] Torsten : Nanette, kannst Du uns hören?
+[15:02] Katharina Brückmann : @Nanette: Kannst du uns hören?
+[15:02] Mark : :-D
+[15:02] Andreas Lueschow : Wir reden schon :D
+[15:02] Katharina Brückmann : Mark wollte noch zwei Sachen sagen
+[15:02] Andreas Lueschow : Audio nochmal einschalten?
+[15:02] Katharina Brückmann : Sehr gut :)
+[15:02] Nanette Rißler-Pipka : wieder das gleiche Problem
+[15:04] Hannes Fischer : Danke, Mark
+[15:06] Matthias : gibt ein readthedocks für die komplette lokale installation (ubuntu oder win10)?
+[15:06] Katharina Brückmann : Darf das Tutorial mit Interessierten geteilt werden?
+[15:07] Matthias : okay, abhängigkeiten im readme?
+[15:08] Matthias : super. eine basic doc wäre gut
+[15:08] Matthias : ah pip polymatheia
+[15:08] Matthias : :)
+[15:09] Matthias : ich finde, der workshop ist super gelaufen, tolle dokumentiert, sehr viel abgedeckt - DANKE!
+[15:10] ina serif : ja!
+[15:10] Torsten : Fand ich auch!
+[15:10] Hannes Fischer : +1
+[15:13] Malte Windrath : +1
+[15:22] Katharina Brückmann : Und sehr gut aufbereitet!
+[15:22] Mark : Danke :-)
+[15:22] Jörg Lehmann : großartige Einführung, super Dokumentation!
+[15:25] Hannes Fischer : Zustimmung!
+[15:26] Mark : Danke auch für all eure spannenden Fragen. Das ist das spannendste für mich am Workshop :-)
+[15:27] Mark : NEIN!
+[15:28] Mark : ;-)
+[15:28] Matthias : genau, WORKshop :)
+[15:28] Tinghui Duan : +1
+[15:34] Matthias : bin bei einem gemeinsamen blogbeitrag gerne dabei
+[15:36] Jörg Lehmann : 1000 DANK!
+[15:37] Nanette Rißler-Pipka : auch Gattungsbezeichnungen kann man aus den Metadaten holen :-)
+[15:39] Katharina Brückmann : Ja, hab ein bisschen mitgeschrieben :)
+[15:40] Nanette Rißler-Pipka : Danke
+[15:40] Matthias : vielleicht würde sich auch ein vertiefender workshop anbieten, als "aufbaustufe" zu diesem heute
+[15:41] Matthias : oder für leute, die schon sowas gemacht haben
+[15:42] Matthias : muss mich leider schon verabschieden. DANKE nochmals!
+[15:42] Hannes Fischer : Gerne Vertiefung
+[15:43] Simon Rebohm : Ich werde das auf jeden Fall auf dem Papier noch mehrfach wiederholen (müssen).
+[15:43] Katharina Brückmann : Ggf. könnte das Tutorial mit den Aufzeichnungen bereit gestellt werden (z.B. auf der AG-Seite, bei dem DHd-Blogbeitrag o.Ä.), sodass andere den Workshop nacharbeiten können?
+[15:43] Christian Sieg : Ich freue mich, dass ich das Tutorium noch nutzen kann!
+[15:43] Torsten : Gute Idee @Katharina!
+[15:43] Nanette Rißler-Pipka : Video wird geprüft... wie gesagt erster TEil lässt sich aktuell wegen der Größe kaum laden... Ich denke mir was aus
+[15:50] Katharina Brückmann : Nochmals vielen Dank!
+[15:50] Tinghui Duan : 1000 Danke! Schönes Wochenende und auf bald!

@@ -1,0 +1,361 @@
+[09:20] Torsten Roeder : Falls es Schwierigkeiten mit der Verbindung gibt: Am besten läuft Big Blue Button erfahrungsgemäß mit Chrome.
+[09:21] Torsten Roeder : Man kann außerdem versuchen, die Videoqualität auf "niedrig" zu stellen, das entlastet evtl. die lokale Bandbreite.
+[09:21] Torsten Roeder : Nach der Vorstellungsrunde können wir die Kameras dann ja auch ausschalten, dann wird es wahrscheinlich insgesamt stabiler.
+[09:35] Harald Lordick : Ohne Kamera ist auch sehr gut ...
+[09:36] Torsten Roeder : Haben wir noch jemanden ohne Kamera vergessen?
+[09:37] Harald Lordick : für mich ok
+[09:42] Andreas Lueschow : http://noeffingtonpost.de/sub/agzz/presentation/
+[09:43] Torsten Roeder : @Hendrijke, läuft es jetzt flüssiger ohne die Videos?
+[09:44] Nanette Rißler-Pipka : Bei der Vorstellungsrunde war Tinghui Duan nicht dabei. Er stößt später dazu, weil er den Ort wechselt, um besseres Internet zu haben :-)
+[09:45] Hendrikje Schauer : Ja, vielen Dank! Jetzt geht es gut, nur leider habe ich von den Vorstellungen nicht viel mitbekommen.
+[09:46] Nanette Rißler-Pipka : Das holen wir in den Pausen nach und versenden eine Teilnehmerliste mit den angegebenen Forschungsfragen
+[09:55] Matthias : wie kommt man in digizeitschriften auf die schnittstelle?
+[09:57] Nanette Rißler-Pipka : Kommt noch später im Tutorial oder meinst du wie findet man die Schnittstelle auf der Webseite?
+[09:59] Matthias : beides :)
+[10:00] Tinghui Duan : Bin wieder da :D
+[10:00] Jörg Lehmann : http://www.digizeitschriften.de/oai2/
+[10:01] Matthias : beim durchklicken kommt man da nicht hin, soweit ich bisher gefunden habe...
+[10:02] Matthias : ah. super. das ist es. muss man wissen :)
+[10:02] Matthias : danke!
+[10:02] Jörg Lehmann : Oben gibt es eine interaktive Zeile, z.B. mit ListRecords(mets), da erhält man dann eine sehr lange Liste ...
+[10:02] Nanette Rißler-Pipka : Genau, das ist das Problem auf Angebotsseite: man glaubt, das interessiert die Nutzenden nicht...
+[10:05] Matthias : aber zum tatsächlichen _nutzen_ braucht man genau das...
+[10:13] Nanette Rißler-Pipka : immer diese jungen Leute: "aus dem letzten Jahrtausend" (tsss) ;-)
+[10:20] Tinghui Duan : Seht ihr auch den Browser von Andreas? Ich sehe immer noch die Folie mit "DFG-RICHTLINIEN"...
+[10:21] Jörg Lehmann : Du findest die Präsentation auch auf http://noeffingtonpost.de/sub/agzz/presentation/#/4/2
+[10:21] Nanette Rißler-Pipka : Nein, ist bei mir nicht so: klicke durch die Folien http://noeffingtonpost.de/sub/agzz/presentation/
+[10:21] Tinghui Duan : Achso, danke!
+[10:22] Tinghui Duan : jetzt kann ich alle Folien durchblättern :D
+[10:34] Mark : Ah, der Optimismus der Jungend ;-)
+[10:41] Tinghui Duan : rechts "Cite and reuse"
+[10:41] Tinghui Duan : darunter findet man METS?
+[10:45] Nanette Rißler-Pipka : Vielleicht bei BBB einfach mal den refresh button klicken? Um die aktuelle Folienansicht wieder zu sehen?
+[10:46] Jörg Lehmann : Super Präsentation, Andreas, souverän gemacht! Vielen Dank!
+[10:46] Tinghui Duan : Danke für die Präsentation!
+[10:46] Harald Lordick : Super, Danke sehr für die Präsentation !
+[10:46] Simon Rebohm : Vielen Dank!
+[10:46] Katharina Brückmann : Vielen Dank für die interessante Präsentation!
+[10:46] Torsten Roeder : Bravo, vielen Dank!
+[10:46] Christian Sieg : Dank!
+[10:46] Matthias : super, danke!
+[10:46] Jozef : Danke!
+[10:47] Mark : https://metadata-tutorial.teaching.room3b.eu
+[10:48] Matthias : 403 : Forbidden
+[10:48] Tinghui Duan : bei mir hat es geklappt
+[10:49] Marjam Trautmann : 2020-09-03 08:48:52+00:00 [Warning] 0/3 nodes are available: 1 node(s) had taints that the pod didn't tolerate, 2 Insufficient cpu.
+[10:49] Hannes Fischer : Funktioniert bei mir.
+[10:49] Malte : bekomme immer noch 403:forbidden
+[10:50] Christian Sieg : Bin dann in der Pause! Danke!
+[10:50] Malte : Maltwind
+[10:50] Jörg Lehmann : Bin drin!
+[10:50] Matthias : https://github.com/MatthiasArnold
+[10:50] Malte : ist mein git benutzername
+[10:50] Bernhard Kölbl : Statusmeldung: 2020-09-03 08:48:52+00:00 [Warning] 0/3 nodes are available: 1 node(s) had taints that the pod didn't tolerate, 2 Insufficient cpu.
+Event log
+[10:50] Jozef : Es hat geklappt!
+[10:50] Harald Lordick : Bin drin (nubuker) !
+[10:50] Marjam Trautmann : hat auch geklappt :)
+[10:50] Angela : bei mir klappt es
+[10:51] Lea Müller-Dannhausen : Bei mir auch.
+[10:51] Matthias : immer noch 403
+[10:51] Bernhard Kölbl : ok, jetzt passt es - Geduld ist nicht meine Stärke...
+[10:51] Katharina Brückmann : Bei mir hat es geklappt :)
+[10:51] Szabó Judit : Bei mir hat es auch geklappt!
+[10:51] Jozef : Entschuldigung, wie lange dauert jetzt die Pause?
+[10:51] Vojtěch Malínek : bin darin, danke! siollte für 15 min weg gehen, aber kommt zurück, wie schnell es möglich wird
+[10:52] Malte : https://github.com/Maltwind
+[10:52] Andreas Lueschow : Pause ist bis 11:15 Uhr angedacht
+[10:52] Torsten Roeder : um 11:15 geht es laut Plan weiter
+[10:52] Simon Rebohm : Läuft!
+[10:52] Matthias : klappt jetzt! :) danke
+[10:53] Malte : Läuft! vielen Dank!
+[10:53] Torsten Roeder : Super!
+[10:53] Matthias : super. dann bis 11:15!
+[11:15] Tinghui Duan : ja!
+[11:15] Jozef : ja
+[11:15] Vojtěch Malínek : ja
+[11:15] Katharina Brückmann : Jup
+[11:15] Hannes Fischer : jaa
+[11:15] Hendrikje Schauer : Ja
+[11:15] Angela : ja
+[11:15] Patrick Dinger : ja
+[11:15] Jörg Lehmann : ja
+[11:15] Malte : ja :)
+[11:15] Sarah Oberbichler : ja
+[11:15] Harald Lordick : bin da
+[11:15] Christian Sieg : Ja
+[11:15] Lea Müller-Dannhausen : Ja
+[11:16] Bernhard Kölbl : da
+[11:16] Simon Rebohm : Vielleicht?
+[11:16] Szabó Judit : ja
+[11:16] Marjam Trautmann : auch da
+[11:17] Matthias : unbedingt feiern! :))
+[11:17] Harald Lordick : So gesehen sind wir alle Informatiker, und mit 99% wäre ich ganz weit vorn ... ?
+[11:20] Jozef : noch nicht
+[11:20] Vojtěch Malínek : Ich habe nicht
+[11:26] Torsten Roeder : Funktioniert. Party!! 🥳
+[11:26] Nanette Rißler-Pipka : Es entsteht gar nichts - da muss man sich erstmal daran gewohnen, einfach nur 30 Sekunden, die vorübergehen ;-) trotzdem Party
+[11:34] ina serif : ... ich versuche vergeblich, das notebook-fenster breiter zu machen, ist bei mir nur 1/5 des bildschirms, nicht wie bei mark - liegt's am browser, oder wie verschiebt man das?
+[11:34] ina serif : ah, okeh
+[11:34] Nanette Rißler-Pipka : bei Firefox geht es bei mir
+[11:34] Sarah Oberbichler : chrome geht bei mir besser
+[11:35] ina serif : ja, sorry, wollte nicht unterbrechen :)
+[11:36] Nanette Rißler-Pipka : Noch eine Frage: löschst du Zeile 1 immer wieder, Mark? oder schreibst du einfach darunter?
+[11:37] ina serif : (mit chrome sehe ich jetzt viel besser, danke sarah!)
+[11:40] Harald Lordick : @Nanette: mit + im menü bekommst du eine neue code cell
+[11:41] Nanette Rißler-Pipka : ja, Danke Problem schon gelöst :-)
+[11:43] Torsten Roeder : Doppelklick unter die letzte Zeile geht auch
+[11:45] Christian Sieg : NameError                                 Traceback (most recent call last)
+<ipython-input-6-e2b6cc86fb3e> in <module>
+----> 1 reader = OAIRecordReader('http://www.digizeitschriften.de/oai2/', max_records=1)
+      2 for record in reader:
+      3     print(record)
+
+NameError: name 'OAIRecordReader' is not defined
+[11:45] Christian Sieg : Okay
+[11:45] Marjam Trautmann : bei mir hatte es dann geklappt, als ich alle weiteren Zellen nochmal ausgeführt habe, nicht nur die erste
+[11:46] Christian Sieg : Danke!
+[11:46] Welcome to <b>Metadaten Workshop AG ZZ</b>!<br><br>For help on using BigBlueButton see these (short) <a href="http://www.bigbluebutton.org/html5" target="_blank"><u>tutorial videos</u></a>.<br><br>To join the audio bridge click the phone button.  Use a headset to avoid causing background noise for others.<br><br><br><br>To join this meeting by phone, dial:<br>  0551-28878675<br>Then enter 13791 as the conference PIN number.<br>To mute and unmute yourself as a phone user press 0.
+[11:51] Nanette Rißler-Pipka : schöner Vergleich :-)
+[11:52] Matthias : wovon hängt die reihenfolge der records ab? ist die immer gleich?
+[11:54] Matthias : okay, nicht stabil. danke
+[11:55] Harald Lordick : Dynamik ist bei OAI vorgesehen: Es gibt ja auch Updates, Löschungen, neue Sätze, die verteilt werden sollen.
+[12:00] Tinghui Duan : Geht es um zwei gleichnamige Zeitschriften oder wird eine zweimal gefunden?
+[12:00] Matthias : bei 10 gibts einen fehler:
+[12:00] Matthias : ---------------------------------------------------------------------------
+KeyError                                  Traceback (most recent call last)
+<ipython-input-14-966e52e166d4> in <module>
+      1 reader = OAIRecordReader('http://www.digizeitschriften.de/oai2/', max_records=10, metadata_prefix='mets', set_spec='EU')
+      2 for record in reader:
+----> 3     print(record.metadata['{http://www.loc.gov/METS/}mets'].mets_dmdSec[0].mets_mdWrap.mets_xmlData.mods_mods.mods_titleInfo.mods_title._text)
+
+KeyError: 0
+[12:00] Tinghui Duan : alles klar, danke
+[12:01] Matthias : was tun?
+[12:02] Jörg Lehmann : das war ja glatt Absicht!
+[12:13] Nanette Rißler-Pipka : habe aus Versehen gleich die 1000 records genommen, jetzt dauert es etwas länger... normal oder?
+[12:13] Tinghui Duan : nach der Pause wird es hoffentlich fertig :D
+[12:14] Katharina Brückmann : Haben wir auch nach dem Workshop noch Zugriff auf das Tutorial?
+[12:14] ina serif : Vielen Dank!
+[12:15] Torsten Roeder : Das war nach meinem Eindruck sehr klar und anschaulich, vielen Dank!
+[12:15] Harald Lordick : Tolles Tutorial, vielen Dank !
+[12:15] Katharina Brückmann : Oh super, vielen Dank!
+[12:15] Tinghui Duan : +1
+[12:15] Matthias : +1
+[12:16] Jozef : Ich habe so etwas zum ersten Mal gesehen, deshalb entschuldige mich, wenn ich etwas Dummes frage: Der Vorgang, der jetzt gezeigt wurde, dient dazu, damit man zu den Schnittstellen von den Periodika kommt, deren Metadaten man untersuchen will. Ist es korrekt?
+[12:16] Jörg Lehmann : Genau - wahnsinnig gut gemacht
+[12:16] Malte : +1
+[12:16] Jozef : Danke.
+[12:17] Szabó Judit : Es war sehr übersichtlich, obwohl ich so etwas noch nie gemacht/gesehen habe. Danke!
+[12:17] Andreas Lueschow : Das war jetzt der Weg, wie man mit Python an die Metadaten kommt. Ohne das Rumklicken auf den Webseiten wie in meinem Vortrag ... :)
+[12:17] Andreas Lueschow : Vorher mal durch die Daten browsen, genau
+[12:18] Hannes Fischer : Dumme Frage: Wo bekomme ich die URLs für die OAI-Schnittstelle her?
+[12:18] Hannes Fischer : danke
+[12:19] Andreas Lueschow : http://www.digizeitschriften.de/kontakt/schnittstellen/
+[12:19] Jozef : Gibt es in dem Tutorial eine Liste mit den Formeln, die ich bei den einzelnen Schritten benutze, um die Metadaten herunterzuladen?
+[12:20] Matthias : wäre ein verzeichnis der oai adressen nicth ne nette sache? oder änderin die sich uzu oft? oder weiss das eh jeder (der damit arbeitet)?
+[12:20] Harald Lordick : Wg. OAI-Schnittstellen lohnt sich auch ein Blic in die DARIAH-Collection-Registry: https://colreg.de.dariah.eu/colreg-ui/
+[12:20] Katharina Brückmann : Das wäre klasse!
+[12:20] Hannes Fischer : +1
+[12:20] Matthias : super, danke!
+[12:21] Jörg Lehmann : Eine schöne Liste fnindet sich auch hier
+[12:21] Jörg Lehmann : https://www.openarchives.org/Register/BrowseSites
+[12:21] Jozef : ok, ich verstehe
+[12:23] Torsten Roeder : Zum Austausch in der Pause steht folgendes Tool zur Verfügung:
+https://www.yotribe.com/r?id=41cb19-036qo
+[12:24] Nanette Rißler-Pipka : Vorsicht Rückkoppelung - bitte im BBB Raum dann stummschalten ;-)
+[12:24] Katharina Brückmann : Ich fürchte, ich kann das Tool nicht nutzen, da eine funktionierende Kamera benötigt wird
+[12:25] Patrick Dinger : Wann treffen wir uns wieder? 13 Uhr?
+[12:26] Nanette Rißler-Pipka : 13:30 Uhr
+[12:26] Hannes Fischer : Ich muss spätesten 16:15 zur Kita... :)
+[12:26] Christian Sieg : Ich muss auch um 16 Uhr weg....
+[12:26] Mark : Der Europeana Teil wird kürzer
+[12:26] Mark : Wir holen das auf!
+[12:26] Harald Lordick : mit droidcam kann das smartphone als pc kamera verwendet werden.
+[12:26] Christian Sieg : Okay!
+[12:27] Tinghui Duan : Okay!
+[12:27] Matthias : bis gleich!
+[12:27] Harald Lordick : Bis bald.
+[12:27] Marjam Trautmann : bis später!
+[12:27] Hendrikje Schauer : Bis später!
+[12:27] Katharina Brückmann : Bis gleich :)
+[13:12] Mark : Für die nächste Session braucht man einen Europeana API Key, den man sich hier besorgen kann: https://pro.europeana.eu/page/get-api
+[13:15] Malte : hat bei mir eine sekunde gedauert :)
+[13:16] Malte : aber das script, was wir vor der mittagspause gestartet haben, läuft bei mir immer noch :/
+[13:17] Katharina Brückmann : Bei mir läuft es auch noch
+[13:21] Harald Lordick : "Paestanischer Glockenkrater"
+[13:21] Hannes Fischer : noch eine Anfängerfrage: Haben Unibibliothekskataloge gewöhnlich eine OAI-Schnittstelle?
+[13:24] Hannes Fischer : alles klar. ich interesse mich besonders für de BASE-Katalog der Uni Bielefeld, weil hier die Sammlung der Zeitschriften der Aufklärung eingebunden ist.
+[13:24] Hannes Fischer : Irgendwie wird hier auch eine OAI-Schnittstelle erwähnt
+[13:25] Harald Lordick : BASE hat eine OAI-Schnittstelle, dort nachfragen !
+[13:25] Hannes Fischer : cool, danke!
+[13:25] Nanette Rißler-Pipka : Andreas, du hast ein ziemliches Echo
+[13:27] Hannes Fischer : OK, verstehe. In meinem Fall liegen auch schon METS-Dateien vor. Wir erfahren ja bestimmt auch noch wie man die systematisch auswerten kann
+[13:29] Jozef : Gibt es bitte eine Schnittstelle für die Sammung ANNO der Österr. Nationalbibliothek?
+[13:30] Harald Lordick : Umfangreiche Dokumentation OAI-PMH: http://www.openarchives.org/OAI/openarchivesprotocol.html
+[13:31] Simon Rebohm : Danke!
+[13:31] Torsten Roeder : Sind alle gut erholt und wieder da?
+[13:31] Hendrikje Schauer : ja!
+[13:31] Szabó Judit : ja
+[13:31] Katharina Brückmann : ja
+[13:32] Vojtěch Malínek : ja :-)
+[13:32] Christian Sieg : Ja
+[13:32] Angela : ja
+[13:32] Simon Rebohm : Schrödingers Chat: Leben die Teilnehmer noch oder nicht?
+[13:33] Torsten Roeder : :D
+[13:37] Nanette Rißler-Pipka : Paestanischer Glockenkrater - stimmt der Titel ist schon sehr schön
+[13:38] Matthias : abfrage bei mir dauert *sehr*lange (>5min) - einfach weiter warten?
+[13:39] Matthias : okay
+[13:40] Matthias : super, "interrupt" hat geholfen
+[13:40] Jörg Lehmann : Wie geht man mit unterschiedlichen Schreibweisen desselben Namens um?
+[13:41] Matthias : versteht die api UTF8?
+[13:42] Matthias : 晶報 produzierte fehler
+[13:42] Matthias : 8
+[13:42] Matthias : egal, ich probiere später
+[13:49] Hendrikje Schauer : Fehlermeldung:
+[13:49] Hendrikje Schauer : NameError                                 Traceback (most recent call last)
+<ipython-input-11-756f6017130e> in <module>
+      1 reader = EuropeanaSearchReader(EUROPEANA_API_KEY, 'Gutzkow OR Zäunemann OR Heyse', profile='rich')
+----> 2 writer = LocalWriter('europeana_test', 'guid')
+      3 writer.write(reader)
+
+NameError: name 'LocalWriter' is not defined
+[13:51] Nanette Rißler-Pipka : Wir wissen nur dass es funktioniert hat, wenn keine Fehlermeldung kommt, korrekt?
+[13:51] Marjam Trautmann : https://metadata-tutorial.teaching.room3b.eu/user/[USERNAME]/tree
+[13:51] Torsten Roeder : Ja, und wenn das Sternchen weg ist
+[13:52] Marjam Trautmann : da sind die dann drin
+[13:52] Marjam Trautmann : gerne :)
+[13:52] Torsten Roeder : Hui, der Username wird ja sogar automatisch in den Link eingefügt. Schick.
+[13:52] Hendrikje Schauer : Brauche noch einmal Hilfe: welche Zeile soll ich noch einmal eingeben? Vielen Dank!
+[13:53] Jörg Lehmann : @Hendrikje:
+[13:53] Jörg Lehmann : reader = EuropeanaSearchReader(EUROPEANA_API_KEY, 'Gutzkow OR Zäunemann OR Heyse', profile='rich')
+writer = LocalWriter('europeana_test', 'guid')
+writer.write(reader)
+[13:53] Nanette Rißler-Pipka : die obere : from polymatheia.data.writer import LocalWriter
+[13:54] Hendrikje Schauer : Perfekt, danke!
+[13:55] Matthias : genau das!
+[13:55] Matthias : "nextCursor"
+[13:55] Matthias : ist eine "EURO"peana... ;)
+[13:57] Matthias : suche nach "jing bao" produziert auch chinesische ergebnisse :)
+[14:02] Torsten Roeder : 1023 Einträge
+[14:05] Christian Sieg : Bei mir kamen 6806 Einträge
+[14:06] Matthias : habe auch mit anderen werten gespielt - kann man den lokalen ordner löschen? manuell?
+[14:06] Christian Sieg : OKAY
+[14:18] Matthias : ist das immer 3ltr oder kan das auch de oder so sein?
+[14:18] Matthias : so war es zu befürchten gewesen
+[14:18] Matthias : :)
+[14:18] Tinghui Duan : Darf ich eine Frage zu reproducibility laut stellen?
+[14:19] Jörg Lehmann : Ich werde auch nie verstehen, warum es = spa ist ;-)
+[14:19] Nanette Rißler-Pipka : Auch Archivare können Fehler machen ;-)
+[14:19] Nanette Rißler-Pipka : Vokabulare?
+[14:21] Marjam Trautmann : hat man nicht einen Timestamp vorliegen indem man die Metadaten ja zu einem gewissen Zeitpunktlokal gespeichert hat?
+[14:22] Nanette Rißler-Pipka : Habe ich auch in den geteilten Notizen festgehalten... Datum aufschreiben...
+[14:23] Tinghui Duan : das ist gute Idee!
+[14:23] Nanette Rißler-Pipka : gute Idee: Forschungsdaten mit publizieren!
+[14:23] Tinghui Duan : Metadaten mit veröffentlichen
+[14:24] Tinghui Duan : JA!
+[14:24] Nanette Rißler-Pipka : geht ganz einfach im DARIAH Repository ;-)
+[14:25] Tinghui Duan : Wäre es denkbar, dass die Datenprovidor in der Zukunft Metadaten visionieren?
+[14:25] Nanette Rißler-Pipka : unwahrscheinlich
+[14:25] Tinghui Duan : ...
+[14:25] Tinghui Duan : alles klar ;)
+[14:26] Tinghui Duan : verstehe, danke1
+[14:26] Hannes Fischer : Ganz andere Frage: Ist es auch möglich/sinnvoll, aus den lokal gespeicherten Daten eine SQL-Datenbank zu basteln?
+[14:27] Hannes Fischer : verstehe, danke
+[14:29] Hannes Fischer : haha,ok
+[14:33] Nanette Rißler-Pipka : kann man or und and Filter kombinieren? also de + ger und type IMAGE?
+[14:33] Nanette Rißler-Pipka : sorry
+[14:37] Nanette Rißler-Pipka : Pause sollte um 15:00 CET sein
+[14:38] Jörg Lehmann : Prima, bis dahin!
+[14:39] Jozef : Darf ich noch um Hilfe bitten? Ich bin beim Speichern der Daten hängen geblieben, kann mir nicht mit der folgenden Fehlermeldung helfen
+[14:39] Jozef : NameError                                 Traceback (most recent call last)
+<ipython-input-18-756f6017130e> in <module>
+      1 reader = EuropeanaSearchReader(EUROPEANA_API_KEY, 'Gutzkow OR Zäunemann OR Heyse', profile='rich')
+----> 2 writer = LocalWriter('europeana_test', 'guid')
+      3 writer.write(reader)
+
+NameError: name 'LocalWriter' is not defined
+[14:39] Nanette Rißler-Pipka : Kurze Info: Pause bis 15:00 CET
+[14:40] Torsten Roeder : Wer plaudern mag, hier der Pausenraum: https://www.yotribe.com/r?id=41cb19-036qo
+[14:40] Matthias : ich würde gerne neu anfangen, auch die "lokalen" daten neu schreiben. muss ich dazu das jupyter notebook neu starten?
+[14:40] Szabó Judit : from polymatheia.data.reader import LocalReader
+[14:41] Nanette Rißler-Pipka : https://metadata-tutorial.teaching.room3b.eu/user/[USERNAME]/tree
+[14:41] Szabó Judit : Josef, diese Zeile brauchst Du, um den Local Reader zu importierenú
+[14:42] Andreas Lueschow : @Matthias: Kannst du unter "File" evtl. zum automatisch angelegten Checkpoint von heute Vormittag zurückkehren?
+[14:43] Andreas Lueschow : Oh, das scheint es nicht zu bringen
+[14:43] Mark : @Matthias: Beantworte ich gleich :-)
+[14:44] Mark : from polymatheia.data.writer import LocalWriter
+[14:49] Mark : import shutil
+shutil.rmtree('digiz_eu')
+[14:51] Hannes Fischer : Wie würde ich vorgehen, wenn ich eine URL zu METS-Daten habe und diese mit Polymatheia bearbeiten will?
+[14:52] Hannes Fischer : ich glaube eine xml datei
+[14:52] Hannes Fischer : ich suche kurz die url
+[14:52] Hannes Fischer : zB: http://ds.ub.uni-bielefeld.de/viewer/metsresolver?id=1923976_001
+[14:56] Mark : https://github.com/scmmmh/polymatheia/issues
+[14:56] Jörg Lehmann : Für meine Forschungsfrage (zu Nosotros, IAI) könnte es sinnvoll sein, alle Artikel-Einträge in der Zeitschrift [liegt in METS/MODS) in Tabellenform zu erhalten, um damit z.B. in OpenRefine weiterzuarbeiten. Behandeln wir das auch noch (Tabellenformat) / gibt es dafür schon Code? Danke
+[14:57] Simon Rebohm : XML-Kompatiblität würde mir auch sehr zugute kommen!
+[15:02] Tinghui Duan : Danke für die Musik!
+[15:02] Nanette Rißler-Pipka : Danke - leider macht der digitale Sound irgendwie Probleme.. Akustik!
+[15:03] Harald Lordick : Mein Audio ist ok.
+[15:03] Torsten Roeder : :D ich muss mehr üben
+[15:04] Simon Rebohm : Quatsch, es lag am Signal!
+[15:05] Torsten Roeder : (war keine Absicht, das Mikro war versehentlich an)
+[15:05] Torsten Roeder : (sagt man dann so)
+[15:05] Torsten Roeder : (jetzt aber konzentration hier)
+[15:08] Harald Lordick : Die Chance für die Gitarre ...
+[15:09] Simon Rebohm : :D
+[15:09] Jörg Lehmann : Die Chance, Mark einen Post-Roboter zu kaufen ...
+[15:15] Jörg Lehmann : Umfassen die tokens auch Satzzeichen?
+[15:30] Jörg Lehmann : Ja, das stimmt - das Feld nach lang: hu ist jetzt mit lang: de gefüllt
+[15:32] Torsten Roeder : Die Bibliothek steht ja auf GitHub zur Verfügung, richtig?
+[15:33] Jörg Lehmann : Ja, auf https://github.com/scmmmh/polymatheia/issues
+[15:34] Katharina Brückmann : Gibt es eine Möglichkeit, sich alle verwendeten Tags in einem Daten-Subset ausgeben zu lassen (damit man weiß, was genau als Filter verwendet werden könnte)?
+[15:35] Katharina Brückmann : Ok, super! Vielen Dank :)
+[15:44] Christian Sieg : proxy_dcterms_isPartOf:"Satirezeitschriften"
+[15:44] Marjam Trautmann : Meldung :)
+[15:46] Katharina Brückmann : Ich bin mir nicht ganz sicher, ob ich die Frage von Nanette richtig verstanden habe: Geht es darum, Subsets z.B. anhand von Zeiträumen, Orten u.ä. zu erstellen?
+[15:47] Christian Sieg : okay, danke!
+[15:54] Nanette Rißler-Pipka : wie schön, da ist er wieder "Der wahre Jakob" @Andreas...
+[15:57] Hannes Fischer : Vielen Dank :)
+[15:57] Torsten Roeder : Danke @Mark fürs Aufholen des Zeitplans!
+[15:57] Torsten Roeder : Und überhaupt für die tollen Erläuterungen.
+[15:57] Christian Sieg : Vielen Dank für den tollen Tag! Habe viel gelernt! Bis morgen!
+[15:57] Jörg Lehmann : Danke @Mark für die tolle Vorbereitung!
+[15:57] Hendrikje Schauer : Vielen Dank!
+[15:57] Tinghui Duan : Vielen Dank!
+[15:57] Mark : Es hat viel Spaß gemacht :-)
+[15:57] Vojtěch Malínek : Vielen Dank!
+[15:57] Jozef : Vielen Dank!
+[15:57] Angela : Danke:-)
+[15:57] Patrick Dinger : Vielen Dank :)
+[15:57] Katharina Brückmann : Definitiv, ich fand es sehr spannend! Danke!
+[15:58] Simon Rebohm : Vielen Dank auch von meiner Seite!
+[15:58] Harald Lordick : Vielen Dank, freue mich auf morgen ...
+[15:58] Marjam Trautmann : Vielen Dank für den tollen Workshop heute, bis morgen :)
+[15:58] Malte : +1
+[15:58] Hannes Fischer : +1
+[15:59] Szabó Judit : Vielen Dank an beide Referenten, es war sehr ertragreich für mich!
+[15:59] Sarah Oberbichler : Vielen Dank an die Vortragenden!
+[15:59] Jörg Lehmann : Bis morgen!
+[15:59] Malte : Bis morgen :)
+[15:59] Katharina Brückmann : Bis morgen :)
+[15:59] Tinghui Duan : Bis morgen!
+[15:59] Bernhard Kölbl : vielen Dank! Bis morgen!
+[15:59] Lea Müller-Dannhausen : Vielen Dank und bis morgen!
+[16:00] Vojtěch Malínek : Bis morgen!
+[16:24] Nanette Rißler-Pipka : https://dhd-ag-zz.github.io/
+[16:29] Hendrikje Schauer : https://www.dla-marbach.de/katalog/bibliothek/
+[16:32] Hendrikje Schauer : https://www.dla-marbach.de/bibliothek/spezialsammlungen/zeitschriften/
+[16:33] Mark : Ich muss los. Wir sehen uns morgen.
+[16:35] Nanette Rißler-Pipka : Tschüss Danke :-)
+[16:39] Nanette Rißler-Pipka : https://www.text-plus.org/forschungsdaten/user-stories/
+[16:40] Nanette Rißler-Pipka : https://www.text-plus.org/en/research-data/user-story-322/
+[16:50] Andreas Lueschow : Ist das das hier?
+https://wiki.k10plus.de/display/K10PLUS/SRU
+[16:54] ina serif : res = GET("http://sru.k10plus.de/vd18?version=1.1&query=dc.title=Nova+Experimenta+Observationes&maximumRecords=10&recordSchema=marcxml")
+
+rawToChar(res$content)
+data = xmlToList(rawToChar(res$content))
+names(data)
+[16:55] ina serif : > data$records$record$recordData$record$datafield$subfield$text
+[17:01] ina serif : https://kxp.k10plus.de/DB=1.65/SET=1/TTL=101/SHW?FRST=103

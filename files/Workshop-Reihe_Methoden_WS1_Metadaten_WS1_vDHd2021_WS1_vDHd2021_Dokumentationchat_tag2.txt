@@ -1,0 +1,325 @@
+
+[09:51] Mark Hall : Guten Morgen!
+[09:52] Nanette Rißler-Pipka : Guten Morgen, habe die geteilten Notizen von gestern wieder rein kopiert... um keine offenen Fragen zu vergessen
+[10:01] Oliver Mahrle : Guten Morgen :)
+[10:01] Esther Menhard : Guten Morgen
+[10:01] Anja Gerber : Guten Morgen. :)
+[10:02] Anja Gerber : Es lädt noch ...
+[10:02] Georg Götz : Morgen, mein Server geht!
+[10:02] Salina : Ich bin drin, Euer Boris ;
+[10:02] Anke Taube : Bei mir hat es auch geklappt :-)
+[10:06] Mark Hall : https://metadata-tutorial.teaching.room3b.eu/user/BENUTZERNAMEN/tree
+[10:06] Anja Gerber : Hat geladen :)
+[10:07] Michael Riszovannij : 2/3 bei mir
+[10:07] Oliver Mahrle : ^
+[10:07] Sinziana Paltineanu : noch nicht geladen
+[10:07] Volker Haider : Läuft  bei mir!
+[10:07] Julia Debernitz : hatte gestern schon geladen
+[10:07] Esther Menhard : es lädt noch
+[10:07] Georg Götz : NameError: name 'EuropeanaSearchReader' is not defined
+[10:07] Michael Riszovannij : 3/4 :)
+[10:08] Sinziana Paltineanu : ich muss heute den Workshop zwischen 10.55 und ~12 verlassen
+[10:09] Sinziana Paltineanu : ok
+[10:10] Kathi Woitas : Ich hatte bis vor wenigen Momeneten keinen Ton. Welche Daten soll man herunter laden?
+[10:10] Michael Riszovannij : bitte diesen link mit europeana in chat kopieren
+[10:10] Michael Riszovannij : bei mir lädt nur bis "spawn pending"
+[10:11] Kathi Woitas : O.K. danke
+[10:11] Salina : https://metadata-tutorial.teaching.room3b.eu/user/BENUTZERNAMEN/tree
+[10:11] Michael Riszovannij : deshab bitte den link
+[10:11] Sinziana Paltineanu : hat geladen :)
+[10:12] Sinziana Paltineanu : beim refresh
+[10:12] Nanette Rißler-Pipka : https://metadata-tutorial.teaching.room3b.eu
+[10:14] Georg Götz : Wie lade ich nochmal JSONWriter? NameError: name 'JSONWriter' is not defined
+[10:15] Nanette Rißler-Pipka : from polymatheia.data.writer import JSONWriter
+[10:16] Michael Riszovannij : NameError: name 'EuropeanaSearchReader' is not defined
+[10:16] Nanette Rißler-Pipka : einfach nochmal die Zelle durchlaufen lassen
+[10:18] Julia Debernitz : doch anderen browser als edge nehmen?
+[10:25] Till Grallert : Danke für diesen wichtigen Hinweis
+[10:28] Ulrike Wuttke : Entschuldigung, es gab eine kleine Feuerlöscheraktion...
+[10:28] Ulrike Wuttke : methaphorisch natürlich
+[10:29] Nanette Rißler-Pipka : bei mir gibt es eine type error Meldung
+[10:30] Nanette Rißler-Pipka : TypeError                                 Traceback (most recent call last)
+<ipython-input-4-bb6f2d70c40b> in <module>
+      5                        ('copy', 'type', 'type'))
+      6 transformed = RecordsTransform(reader, mapping)
+----> 7 df = PandasDFWriter().write(transformed)
+
+/opt/conda/lib/python3.8/site-packages/polymatheia/data/writer.py in write(self, records)
+    236         for key, values in columns.items():
+    237             try:
+--> 238                 columns[key] = [int(v) for v in values]
+    239             except ValueError:
+    240                 try:
+
+/opt/conda/lib/python3.8/site-packages/polymatheia/data/writer.py in <listcomp>(.0)
+    236         for key, values in columns.items():
+    237             try:
+--> 238                 columns[key] = [int(v) for v in values]
+    239             except ValueError:
+    240                 try:
+
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'
+[10:30] Birte Neubauer : bei mir ebenso
+[10:30] Martin Dröge : bei mir der gleiche Fehler
+[10:32] Michael Riszovannij : bei mir bei Out:  _
+[10:32] Michael Riszovannij : keine Daten
+[10:33] Michael Riszovannij : habe nur kopiert
+[10:33] Ulrike Wuttke : bei mir auch der fehler, nur kopiert
+[10:34] Martin Dröge : ich eigentlich auch..., kann aber den Download nochmal probieren
+[10:36] Nanette Rißler-Pipka : reader = EuropeanaSearchReader(EUROPEANA_API_KEY, 'Gutzkow OR Zäunemann OR Heyse', profile='rich')
+writer = JSONWriter('europeana_test', 'guid')
+writer.write(reader)
+[10:41] Mark Hall : mapping = ('parallel', ('copy', 'id', 'id'),
+                       ('sequence', ('copy', 'lang', 'dcLanguage[0]'),
+                                    ('fill', 'lang', 'NA')),
+                       ('custom', 'title_tokens', lambda record: len(record.title[0].split())),
+                       ('copy', 'completeness', 'europeanaCompleteness'),
+                       ('copy', 'type', 'type'))
+transformed = RecordsTransform(reader, mapping)
+df = PandasDFWriter().write(transformed)
+[10:42] Michael Riszovannij : und dann df?
+[10:43] Michael Riszovannij : weiterhin: Out : _
+[10:43] Birte Neubauer : top danke hat funktioniert
+[10:44] Martin Dröge : Funktioniert. Und danke für die Fehlerlösung und -erklärung!
+[10:44] Michael Riszovannij : wenn bei den anderen klappt wird bei mir auch gleich, bin optimistisch :)
+[10:45] Ulrike Wuttke : Hat funktioniert, war erst nur zu schnell mit df (da hat es oben noch gerödelt und ich habe natürlich eine Fehlermeldung bekommen)
+[10:46] Michael Riszovannij : dann warte ich etwas mit der eingbe von df :)
+[10:48] Michael Riszovannij : da isses. danke :)
+[10:51] Ulrike Wuttke : welche sprache ist 'und'?
+[10:52] Nanette Rißler-Pipka : Metadaten sind messy, messy - besonders die von Europeana, aber auch alle anderen
+[10:54] Ulrike Wuttke : also Bilder?
+[10:55] Till Grallert : Bei Namen ist das relativ relevant, da z.B. "Martin" keiner Sprache, sondern nur einem Alphabet zugerechnet werden kann
+[10:55] Till Grallert : i.e. "und-LATN"
+[11:08] Ulrike Wuttke : mean ist der Median?
+[11:08] Ulrike Wuttke : danke
+[11:12] Ulrike Wuttke : das sind wahrscheinlich Titel aus der FN ;-)
+[11:22] Frank Zöllner : "Ich hasse Software" - I feel you, Mark. :)
+[11:30] Julia Debernitz : Kannst du uns den fertigen Code dann nochmal kopieren?
+[11:31] Ulrike Wuttke : warum steht da immer noch spa, dass hast du doch gerade anders gemappt?
+[11:31] Ulrike Wuttke : achso
+[11:33] Ulrike Wuttke : das heißt wenn wir uns jetzt eine Tabelle ausgeben lassen, haben wir jetzt weniger language differenz in der betrffenden spalte, ja?
+[11:34] Ulrike Wuttke : Fehlermeldung: File "<tokenize>", line 4
+    elif record.lang == 'hun':
+    ^
+IndentationError: unindent does not match any outer indentation level
+[11:35] Till Grallert : Wie wäre es, wenn wir eine threshhold für die Häufigkeit setzen? Wie geht das in Python?
+[11:35] Ulrike Wuttke : weil ich kein ungarisch habe?
+[11:35] Ulrike Wuttke : ahhhhhh, stimmt!
+[11:37] Kathi Woitas : Recherche Language Codes. https://www.loc.gov/standards/iso639-2/php/langcodes-search.php
+[11:38] Till Grallert : Vielen Dank
+[11:40] Julia Debernitz : jetzt hab ich den teil mit den abschneiden der wenigen sprachen verpasst
+[11:40] Anja Gerber : Ich auch :)
+[11:40] Frank Zöllner : Wenn ich die Filter wieder reduziere, werden die ausgeschlossenen Daten wieder hinzugefügt?
+[11:42] Nanette Rißler-Pipka : dies muss hinzugefügt werden, um die wenigen Sprachen zu entfernen:  ('neq', ['lang'], 'he'),
+        ('neq', ['lang'], 'no'),
+[11:42] Ulrike Wuttke : ehhm
+[11:43] Anja Gerber : Ich probier noch :)
+[11:43] Julia Debernitz : ja, passt
+[11:46] Julia Debernitz : pause bis 12
+[11:46] Michael Riszovannij : prima :)
+[11:46] Anja Gerber : Hat funktioniert , danke . :)
+[11:47] Mark Hall : Super!
+[11:47] Salina : Ich verabschiede mich aus der Runde. Vielen Dank für den Workshop und das hilfreiche Tutorial, ich habe einiges mitgenommen.
+
+Viel Spaß und Erfolg allen Teilnehmer:innen bei den Hands-On Projekten
+[11:54] Ulrike Wuttke : ich habe leider auch eine Fehlermeldung erhalten
+[11:55] Ulrike Wuttke : ---------------------------------------------------------------------------
+KeyError                                  Traceback (most recent call last)
+/opt/conda/lib/python3.8/site-packages/pandas/core/indexes/base.py in get_loc(self, key, method, tolerance)
+   3079             try:
+-> 3080                 return self._engine.get_loc(casted_key)
+   3081             except KeyError as err:
+
+pandas/_libs/index.pyx in pandas._libs.index.IndexEngine.get_loc()
+
+pandas/_libs/index.pyx in pandas._libs.index.IndexEngine.get_loc()
+
+pandas/_libs/hashtable_class_helper.pxi in pandas._libs.hashtable.PyObjectHashTable.get_item()
+
+pandas/_libs/hashtable_class_helper.pxi in pandas._libs.hashtable.PyObjectHashTable.get_item()
+
+KeyError: 'title.tokens'
+
+The above exception was the direct cause of the following exception:
+
+KeyError                                  Traceback (most recent call last)
+<ipython-input-14-548899b82ba7> in <module>
+----> 1 df['title.tokens'].describe()
+
+/opt/conda/lib/python3.8/site-packages/pandas/core/frame.py in __getitem__(self, key)
+   3022             if self.columns.nlevels > 1:
+   3023                 return self._getitem_multilevel(key)
+-> 3024             indexer = self.columns.get_loc(key)
+   3025             if is_integer(indexer):
+   3026                 indexer = [indexer]
+
+/opt/conda/lib/python3.8/site-packages/pandas/core/indexes/base.py in get_loc(self, key, method, tolerance)
+   3080                 return self._engine.get_loc(casted_key)
+   3081             except KeyError as err:
+-> 3082                 raise KeyError(key) from err
+   3083 
+   3084         if tolerance is not None:
+
+KeyError: 'title.tokens'
+[11:55] Ulrike Wuttke : bei: df['title.tokens'].describe()
+[11:55] Georg Götz : Tschüß!
+[12:01] Frank Zöllner : :D
+[12:02] Ulrike Wuttke : sehr sympatisch!
+[12:03] Julia Debernitz : wir sehen noch nicht den bildschirm, falls du den teilen möchtest :)
+[12:23] Nanette Rißler-Pipka : bei den title tokens fehlt ein ' im skript: df[df['lang] == 'de']['title_tokens']
+[12:24] Michael Riszovannij : NameError                                 Traceback (most recent call last)
+[12:24] Nanette Rißler-Pipka : richtig: df[df['lang'] == 'de']['title_tokens']
+[12:26] Michael Riszovannij : NameError: name 'df' is not defined
+[12:27] Michael Riszovannij : ok
+[12:31] Ulrike Wuttke : Frage
+[12:49] Julia Eibinger : Ich muss mich leider ins Seminar verabschieden. Vielen Dank für die informativen spannenden zwei Tage!
+[12:52] Nanette Rißler-Pipka : Folgende Fehlermedlung für die ursprünglich ausgewählten Sprachen: NameError                                 Traceback (most recent call last)
+<ipython-input-55-f9745cc53d7c> in <module>
+----> 1 df2 = DataFrame([{'text': 1089, 'image': 22, 'sound': 5},
+      2                  {'text': 21, 'image': 1, 'sound': 0},
+      3                  {'text': 19, 'image': 1, 'sound': 0},
+      4                  {'text': 11, 'image': 2, 'sound': 0}])
+
+NameError: name 'DataFrame' is not defined
+[12:52] Shasha Li : Kann man den Mann-Whitney-U-Test nur auf ordinale Daten verwenden? Sind Längen von Titel nicht metrische Daten?
+[12:54] Shasha Li : Okay, danke:)
+[13:00] Ulrike Wuttke : okay, das macht Sinn!
+[13:01] Anja Gerber : Wann ist denn eig. Mittagspause?
+[13:02] Anja Gerber : ok :)
+[13:02] Welcome to <b>Metadaten Workshop AG ZZ</b>!<br /><br />For help on using BigBlueButton see these (short) <a><u>tutorial videos</u></a>.<br /><br />To join the audio bridge click the phone button.  Use a headset to avoid causing background noise for others.<br /><br /><br /><br />To join this meeting by phone, dial:<br />  0551-288786771<br />Then enter 76482 as the conference PIN number.<br />To mute and unmute yourself as a phone user press 0.
+[13:04] Nanette Rißler-Pipka : Sorry - mein Internet hatte gerade einen Aussetzer
+[13:04] Birte Neubauer : Könntest du den Block nochmal reinkopieren, mein Code wurde leider nicht gespeichert
+[13:06] Anja Gerber : Funktioniert :)
+[13:06] Anja Gerber : import seaborn
+from polymatheia.data.reader import JSONReader
+from polymatheia.data.writer import PandasDFWriter
+from polymatheia.filter import RecordsFilter
+from polymatheia.transform import RecordsTransform
+
+def map_language(record):
+    if record.lang == 'ger' or record.lang == 'deu' or record.lang == 'Deutsch' or record.lang == 'German':
+        return 'de'
+    elif record.lang == 'hun':
+        return 'hu'
+    elif record.lang == 'swe':
+        return 'sv'
+    elif record.lang == 'pol':
+        return 'pl'
+    elif record.lang == 'fre' or record.lang == 'fra':
+        return 'fr'
+    elif record.lang == 'cat':
+        return 'ca'
+    elif record.lang == 'lat':
+        return 'la'
+    elif record.lang == 'ita':
+        return 'it'
+    elif record.lang == 'nld' or record.lang == 'Dutch':
+        return 'nl'
+    elif record.lang == 'dan' or record.lang == 'Danish':
+        return 'da'
+    elif record.lang == 'ell' or record.lang == 'gre':
+        return 'el'
+    elif record.lang == 'eng':
+        return 'en'
+    elif record.lang == 'heb':
+        return 'he'
+    elif record.lang == 'spa':
+        return 'es'
+    elif record.lang == 'lit':
+        return 'lt'
+    return record.lang
+reader = JSONReader('europeana_test')
+mapping = ('parallel', ('copy', 'id', 'id'),
+                       ('sequence', ('copy', 'lang', 'dcLanguage[0]'),
+                                    ('custom', 'lang', map_language)),
+                       ('custom', 'title_tokens', lambda record: len(record.title[0].split())),
+                       ('copy', 'completeness', 'europeanaCompleteness'),
+                       ('copy', 'type', 'type'))
+transformed = RecordsTransform(reader, mapping)
+fltr = ('and', ('exists', ['lang']),
+               ('neq', ['lang'], 'mul'),
+               ('neq', ['lang'], 'zxx'),
+               ('neq', ['lang'], 'und'),
+               ('lt', ['title_tokens'], 30))
+filtered = RecordsFilter(transformed, fltr)
+df = PandasDFWriter().write(filtered)
+[13:08] Birte Neubauer : Danke!
+[13:22] Ulrike Wuttke : das schwierigste ist dann wohl der Code für den statistischen Test der Visualisierung ;-)
+[13:23] Torsten Roeder : Eine kurze Bitte an alle, die eine Teilnahmebescheinigung wünschen: Schreibt mir kurz hier im Privatchat oder per Mail an torsten.roeder@leopoldina.org Euren vollständigen Namen (ggf. mit Titel) und Eure Anschrift (bitte selbst entscheiden, ob privat oder Institution), wie sie auf der Bescheinigung erscheinen sollen. Ich bereite das dann schon mal vor.
+[13:24] Ulrike Wuttke : super angebot, danke Mark!
+[13:25] Frank Zöllner : War gerade abgelenkt: Wann geht es weiter?
+[13:25] Julia Debernitz : jetzt hatte ich kurz weggehört :D
+[13:25] Volker Haider : Passt für mich! :)
+[13:25] Sinziana Paltineanu : ok!
+[13:25] Anja Gerber : Wie lange?
+[13:25] Till Grallert : ja. ich bin dann aber wahrscheinlich nicht mehr dabei, da die Kinder rufen :-)
+[13:25] Anja Gerber : Passt.
+[13:25] Anke Taube : Ich habe leider ab 14:00 Uhr einen Termin. Wann macht es Sinn, wieder reinzukommen? Ich könnte ab 15:30 Uhr
+[13:25] Till Grallert : habt vielen Dank
+[13:25] Mark Hall : @Till :-)
+[13:25] Georg Götz : Ja, 1430...
+[13:25] Torsten Roeder : Hier kurz zur Doku: 14.30 gehts weiter :)
+[13:25] Anke Taube : Ok, danke :-)
+[13:27] Shasha Li : Vielen Dank!
+[13:28] Ulrike Wuttke : gut, dann bis später, schöne Pause!
+[14:07] Till Grallert : Jetzt habe ich doch noch eine Frage zum XMLWriter aus polytheia: Der scheint a) nicht einfach die Daten, die von OAI-PMH als METS kommen, lokal zu speichern,
+[14:08] Till Grallert : sondern JSON oder ein internes Datenformat als XML zu serialisieren. Dabei werden dann keine Namespaces und Attribute mehr unterstützt
+[14:08] Till Grallert : Beispiel-Output: <httpwww.loc.govMETSmets>
+            <_attrib>
+                <OBJID/>
+                <xsi_schemaLocation>http://www.loc.gov/standards/premis/ http://www.loc.gov/standards/premis/v2/premis-v2-0.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-5.xsd http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd http://www.loc.gov/standards/mix/ http://www.loc.gov/standards/mix/mix.xsd</xsi_schemaLocation>
+            </_attrib>
+            <mets_metsHdr>
+[14:28] Nanette Rißler-Pipka : In den geteilten Notizen befinden sich auch Angaben zu den Gruppenräumen
+[14:39] Andreas Lueschow : Thema: Datenquellen/Schnittstellen. Wie komme ich an die Daten die ich brauche? (gleich bei Andreas in Raum 2)
+[14:41] Birte Neubauer : Ich hätte Interesse daran
+[14:41] Anja Gerber : Ich hab auch Interesse an XML
+[14:42] Ulrike Wuttke : Andreas, schaust Du Dir nur die verschiedenen Schnittstellen an oder tauchen wir dann auch in die Daten ein?
+[14:43] Andreas Lueschow : Ich kann nichts versprechen aber wir können es versuchen!
+[16:08] Volker Haider : Ich habe leider einen Termin noch außer Haus uns muss daher früher los. Danke für den interessanten Workshop! Mein Kopf raucht jetzt :D
+[16:09] Nanette Rißler-Pipka : Schön, dass du dabei warst: wir melden uns später nochmal bei allen mit Info
+[16:17] Mark Hall : 'collection:newspaper AND is_fulltext:*'
+[16:20] Mark Hall : 'collection:newspaper AND is_fulltext:true'
+[16:21] Till Grallert : Idee: die AG ZZ sammelt die Liste mit SRU Schnittstellen und teilt sie auf ihrer Website
+[16:22] Nanette Rißler-Pipka : Eine Sammlung von OAI-PMH Schnittstellen ausgewählter Portale mit Zeitungen und Zeitschriften findet sich hier
+[16:22] Esther Menhard : Danke für den HInweis
+[16:23] Nanette Rißler-Pipka : https://dhd-ag-zz.github.io/workshops/AGZZ-OAI-PMHSchnittstellen.pdf
+[16:25] Ulrike Wuttke : SRU=Search/Retrieve via URL
+[16:26] Ulrike Wuttke : Es ist gerne gesehen, aber kein Muss ;-)
+[16:28] Anke Taube : Die DNB OAI https://services.dnb.de/oai
+/repository?verb=Identify ist mittlerweile ohne Anmeldung zugänglich
+[16:29] Anke Taube : http://services.dnb.de/oai2/repository
+[16:31] Ulrike Wuttke : Dann hat Andreas noch missioniert ;-)
+[16:31] Mark Hall : :-D
+[16:32] Andreas Lueschow : Ulrike hat große, namhafte Bibliotheken an den Pranger gestellt!
+[16:32] Esther Menhard : :D
+[16:32] Nanette Rißler-Pipka : Unverschämt: hoffentlich keine ehemaligen Arbeitgeber von ihr!
+[16:33] Nanette Rißler-Pipka : ;-)
+[16:34] Torsten Roeder : Hier nochmal kurz der Hinweis zur Teilnahmebescheinigung: Schreibt mir kurz hier im Privatchat oder per Mail an torsten.roeder@leopoldina.org Euren vollständigen Namen (ggf. mit Titel) und Eure Anschrift (bitte selbst entscheiden, ob privat oder Institution), wie sie auf der Bescheinigung erscheinen sollen. Ich bereite die Bescheinigungen gerade vor.
+[16:37] Frank Zöllner : Und wenn es nicht funktioniert, liegt es am Namespace!
+[16:38] Torsten Roeder : https://github.com/torstenroeder/xslt-by-example/
+[16:44] Ulrike Wuttke : 😇
+[16:45] Ulrike Wuttke : das klingt jetzt aber schon etwas kompliziert vor allem nach den 2 Tagen 🤪
+[16:47] Ulrike Wuttke : Es klingt immer so easy bei den Informatikern, deswegen sind auch so viele Tutorials so schwer
+[16:47] Mark Hall : @Ulrike :-D
+[16:47] Ulrike Wuttke : die von Mark waren echt eine positive ausnahme!
+[16:47] Mark Hall : Sehr wahr, sehr wahr.
+[16:48] Anke Taube : Dem stimme ich zu! Sehr tolles Tutorial :-)
+[16:48] Esther Menhard : Kann ich mich nur anschließen
+[16:48] Mark Hall : Danke! Es hat wie immer Spaß gemacht!
+[16:48] Frank Zöllner : Hat Spaß gemacht und war sehr informativ! Vielen Dank!
+[16:49] Anja Gerber : Vielen Dank für den tollen Workshop :)
+[16:49] Julia Debernitz : finde ich gut
+[16:49] Sinziana Paltineanu : Vielen Dank für den tollen Workshop und für die Organisation! Hat viel Spaß gemacht  :)
+[16:50] Birte Neubauer : Dem schließe ich mich an! War wirklich spannend :)
+[16:50] Hüsniye : Vielen Dank für den Workshop! hat Spaß gemacht und war informativ :)
+[16:50] Ulrike Wuttke : ahhhhh
+[16:50] Nanette Rißler-Pipka : DOWNLOAD
+[16:50] Martin Dröge : Besten Dank für den tollen Workshop!
+[16:51] Ulrike Wuttke : und das kann ich dann dockern, jiha
+[16:52] Ulrike Wuttke : nanette, wo ist das PFD?
+[16:54] Ulrike Wuttke : großen Dank an Mark und an alle anderen!
+[16:55] Sophie Hammer : vielen Dank für den Workshop und die Organisation!
+[16:55] Anke Taube : Ich freue mich über die Teilnahme an https://vdhd2021.hypotheses.org/278 (Experiment DNBLab) am 22.04.2021. Da nehme ich sehr gerne nochmal alle Anforderungen an die DNB als Datengeber mit :-)
+[16:55] Esther Menhard : Vielen Dank für den super Workshop
+[16:56] Anke Taube : Ciao und danke			
